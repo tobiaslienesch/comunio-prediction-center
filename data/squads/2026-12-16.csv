@@ -1,0 +1,533 @@
+verein,spieler_id,name,position,punkte,einsaetze,punkte_pro_spiel,marktwert,trend
+1. FC Bayern München,30755,Neuer,Torwart,20,5 (5),"4,00",610000,steigend (Staerke 3)
+1. FC Bayern München,34284,Bärtl,Torwart,0,-,-,160000,unbekannt
+1. FC Bayern München,34538,Podar-Stiube,Torwart,0,-,-,180000,fallend (Staerke 1)
+1. FC Bayern München,33494,Urbig,Torwart,33,7 (7),"4,71",2020000,fallend (Staerke 1)
+1. FC Bayern München,31216,Ulreich,Torwart,19,2 (2),"9,50",1750000,steigend (Staerke 5)
+1. FC Bayern München,33975,Brown,Abwehr,70,13 (12),"5,83",10110000,fallend (Staerke 1)
+1. FC Bayern München,33894,Boey,Abwehr,13,6 (5),"2,60",2730000,steigend (Staerke 1)
+1. FC Bayern München,32157,Tah,Abwehr,59,10 (10),"5,90",9180000,fallend (Staerke 1)
+1. FC Bayern München,33823,Kim,Abwehr,44,8 (8),"5,50",5260000,fallend (Staerke 5)
+1. FC Bayern München,33796,Buchmann,Abwehr,0,-,-,160000,unbekannt
+1. FC Bayern München,34205,Kiala,Abwehr,0,-,-,170000,fallend (Staerke 1)
+1. FC Bayern München,33496,Itō,Abwehr,5,4 (2),"2,50",2290000,steigend (Staerke 3)
+1. FC Bayern München,33386,Stanišić,Abwehr,41,12 (12),"3,42",5750000,fallend (Staerke 2)
+1. FC Bayern München,33021,Davies,Abwehr,49,9 (9),"5,44",8970000,steigend (Staerke 1)
+1. FC Bayern München,32800,Laimer,Abwehr,29,8 (8),"3,63",3370000,fallend (Staerke 3)
+1. FC Bayern München,32720,Upamecano,Abwehr,83,11 (11),"7,55",13060000,fallend (Staerke 2)
+1. FC Bayern München,34357,Osmani,Mittelfeld,0,-,-,170000,unbekannt
+1. FC Bayern München,34466,Saibari,Mittelfeld,41,8 (8),"5,13",5380000,steigend (Staerke 3)
+1. FC Bayern München,34207,Santos Daiber,Mittelfeld,0,-,-,400000,fallend (Staerke 1)
+1. FC Bayern München,34206,Karl,Mittelfeld,57,12 (12),"4,75",11670000,unbekannt
+1. FC Bayern München,34321,Bara,Mittelfeld,0,2 (1),"0,00",570000,fallend (Staerke 4)
+1. FC Bayern München,33854,Pavlović,Mittelfeld,93,12 (12),"7,75",20790000,steigend (Staerke 2)
+1. FC Bayern München,33504,Bischof,Mittelfeld,57,12 (12),"4,75",13420000,unbekannt
+1. FC Bayern München,33236,Musiala,Mittelfeld,16,4 (4),"4,00",7580000,fallend (Staerke 1)
+1. FC Bayern München,32445,Kimmich,Mittelfeld,79,10 (10),"7,90",22010000,steigend (Staerke 3)
+1. FC Bayern München,34014,Olise,Sturm,105,11 (11),"9,55",25940000,fallend (Staerke 1)
+1. FC Bayern München,34536,Codjo-Evora,Sturm,6,4 (3),"2,00",4650000,steigend (Staerke 5)
+1. FC Bayern München,34524,Binder,Sturm,0,2 (1),"0,00",1630000,fallend (Staerke 4)
+1. FC Bayern München,34350,Cardozo,Sturm,0,-,-,470000,fallend (Staerke 3)
+1. FC Bayern München,33838,Kane,Sturm,79,10 (10),"7,90",15970000,steigend (Staerke 1)
+1. FC Bayern München,34254,Luis Díaz,Sturm,46,9 (9),"5,11",19860000,fallend (Staerke 1)
+1. FC Bayern München,32696,Gnabry,Sturm,23,6 (6),"3,83",13550000,steigend (Staerke 5)
+Borussia Dortmund,33539,Ostrzinski,Torwart,0,-,-,160000,unbekannt
+Borussia Dortmund,31988,Drewes,Torwart,0,-,-,180000,steigend (Staerke 1)
+Borussia Dortmund,32638,Kobel,Torwart,63,12 (12),"5,25",2760000,fallend (Staerke 1)
+Borussia Dortmund,32841,Meyer,Torwart,4,1 (1),"4,00",1090000,steigend (Staerke 5)
+Borussia Dortmund,34084,Mané,Abwehr,11,4 (4),"2,75",1700000,steigend (Staerke 5)
+Borussia Dortmund,34114,Svensson,Abwehr,60,11 (11),"5,45",5270000,fallend (Staerke 5)
+Borussia Dortmund,34539,Riedl,Abwehr,0,1 (0),-,480000,steigend (Staerke 5)
+Borussia Dortmund,34346,Reggiani,Abwehr,2,1 (1),"2,00",280000,fallend (Staerke 1)
+Borussia Dortmund,34422,Gadou,Abwehr,46,13 (12),"3,83",5720000,fallend (Staerke 1)
+Borussia Dortmund,34423,Prates,Abwehr,3,2 (1),"3,00",320000,fallend (Staerke 1)
+Borussia Dortmund,31935,Can,Abwehr,0,-,-,680000,steigend (Staerke 2)
+Borussia Dortmund,32452,Anton,Abwehr,52,12 (12),"4,33",5810000,fallend (Staerke 1)
+Borussia Dortmund,33167,Bensebaini,Abwehr,27,8 (8),"3,38",3080000,fallend (Staerke 2)
+Borussia Dortmund,33141,Ryerson,Abwehr,31,11 (10),"3,10",4320000,steigend (Staerke 2)
+Borussia Dortmund,33038,N. Schlotterbeck,Abwehr,62,11 (11),"5,64",14850000,steigend (Staerke 1)
+Borussia Dortmund,34424,Lerma,Mittelfeld,0,-,-,170000,unbekannt
+Borussia Dortmund,34495,Karetsas,Mittelfeld,33,9 (8),"4,13",10620000,steigend (Staerke 1)
+Borussia Dortmund,34503,Konstantelias,Mittelfeld,12,1 (1),"12,00",3060000,unbekannt
+Borussia Dortmund,34505,Veerman,Mittelfeld,61,12 (12),"5,08",10830000,steigend (Staerke 4)
+Borussia Dortmund,34507,dos Santos,Mittelfeld,0,-,-,160000,unbekannt
+Borussia Dortmund,34519,Nwaneri,Mittelfeld,28,10 (7),"4,00",2230000,fallend (Staerke 3)
+Borussia Dortmund,33498,F. Nmecha,Mittelfeld,119,13 (13),"9,15",18190000,unbekannt
+Borussia Dortmund,32590,Sabitzer,Mittelfeld,21,10 (8),"2,63",1590000,fallend (Staerke 4)
+Borussia Dortmund,34364,Kaba,Mittelfeld,0,-,-,160000,unbekannt
+Borussia Dortmund,34200,Bellingham,Mittelfeld,60,13 (13),"4,62",7020000,fallend (Staerke 3)
+Borussia Dortmund,33208,Beier,Mittelfeld,56,13 (13),"4,31",7830000,steigend (Staerke 3)
+Borussia Dortmund,34117,Chukwuemeka,Mittelfeld,24,7 (7),"3,43",3600000,unbekannt
+Borussia Dortmund,34362,Albert,Sturm,6,3 (2),"3,00",640000,fallend (Staerke 2)
+Borussia Dortmund,34347,Inácio,Sturm,-4,2 (1),"-4,00",560000,steigend (Staerke 3)
+Borussia Dortmund,32667,Guirassy,Sturm,68,11 (11),"6,18",20010000,steigend (Staerke 2)
+Borussia Dortmund,34283,Fábio Silva,Sturm,58,12 (12),"4,83",9680000,steigend (Staerke 3)
+RB Leipzig,33919,Vandevoordt,Torwart,63,11 (11),"5,73",2960000,unbekannt
+RB Leipzig,32267,Zingerle,Torwart,0,-,-,160000,unbekannt
+RB Leipzig,32481,Nyland,Torwart,10,2 (2),"5,00",480000,fallend (Staerke 1)
+RB Leipzig,34479,Estève,Abwehr,35,7 (7),"5,00",3260000,fallend (Staerke 4)
+RB Leipzig,34431,Koné,Abwehr,1,3 (3),"0,33",530000,steigend (Staerke 5)
+RB Leipzig,31846,W. Orbán,Abwehr,71,13 (13),"5,46",6590000,fallend (Staerke 5)
+RB Leipzig,33848,Finkgräfe,Abwehr,12,4 (4),"3,00",1050000,unbekannt
+RB Leipzig,33837,Lukeba,Abwehr,38,8 (8),"4,75",4550000,fallend (Staerke 3)
+RB Leipzig,33436,Raum,Abwehr,64,11 (11),"5,82",10370000,fallend (Staerke 1)
+RB Leipzig,32461,Henrichs,Abwehr,34,10 (9),"3,78",2980000,fallend (Staerke 4)
+RB Leipzig,32581,Klostermann,Abwehr,-3,1 (1),"-3,00",250000,unbekannt
+RB Leipzig,32889,Baku,Abwehr,63,10 (9),"7,00",6730000,steigend (Staerke 1)
+RB Leipzig,33353,Reitz,Mittelfeld,48,9 (9),"5,33",7470000,unbekannt
+RB Leipzig,34348,Kaltefleiter,Mittelfeld,0,-,-,160000,unbekannt
+RB Leipzig,34238,Maksimović,Mittelfeld,39,7 (7),"5,57",3360000,steigend (Staerke 2)
+RB Leipzig,34185,Banzuzi,Mittelfeld,48,12 (12),"4,00",5430000,steigend (Staerke 1)
+RB Leipzig,34042,Gebel,Mittelfeld,0,-,-,170000,unbekannt
+RB Leipzig,34518,El Aynaoui,Mittelfeld,49,12 (12),"4,08",6390000,fallend (Staerke 3)
+RB Leipzig,33991,Ouédraogo,Mittelfeld,6,1 (1),"6,00",2910000,steigend (Staerke 2)
+RB Leipzig,32977,Baumgartner,Mittelfeld,45,7 (7),"6,43",16280000,fallend (Staerke 1)
+RB Leipzig,33695,Gruda,Mittelfeld,69,11 (11),"6,27",16710000,fallend (Staerke 2)
+RB Leipzig,33769,Seiwald,Mittelfeld,24,10 (9),"2,67",1550000,fallend (Staerke 5)
+RB Leipzig,34515,Guiu,Sturm,1,1 (1),"1,00",2000000,unbekannt
+RB Leipzig,33151,Nkunku,Sturm,75,11 (11),"6,82",19700000,fallend (Staerke 1)
+RB Leipzig,34309,Konaté,Sturm,1,2 (1),"1,00",160000,unbekannt
+RB Leipzig,34271,Rômulo,Sturm,71,11 (11),"6,45",10010000,fallend (Staerke 5)
+RB Leipzig,34240,Bakayoko,Sturm,0,3 (2),"0,00",250000,unbekannt
+RB Leipzig,34116,T. Gomis,Sturm,52,13 (13),"4,00",5710000,fallend (Staerke 1)
+RB Leipzig,34039,Nusa,Sturm,95,13 (13),"7,31",15710000,fallend (Staerke 3)
+Bayer 04 Leverkusen,31827,Blaswich,Torwart,0,-,-,160000,unbekannt
+Bayer 04 Leverkusen,32007,Lomb,Torwart,0,-,-,160000,unbekannt
+Bayer 04 Leverkusen,32925,Flekken,Torwart,53,13 (13),"4,08",2110000,steigend (Staerke 2)
+Bayer 04 Leverkusen,34498,Medina,Abwehr,47,10 (10),"4,70",4400000,fallend (Staerke 3)
+Bayer 04 Leverkusen,34496,Gutiérrez,Abwehr,65,13 (13),"5,00",9510000,fallend (Staerke 1)
+Bayer 04 Leverkusen,34277,Lucas Vázquez,Abwehr,3,5 (4),"0,75",370000,fallend (Staerke 2)
+Bayer 04 Leverkusen,34272,Badé,Abwehr,23,7 (6),"3,83",3770000,steigend (Staerke 5)
+Bayer 04 Leverkusen,34217,Quansah,Abwehr,54,13 (13),"4,15",6730000,unbekannt
+Bayer 04 Leverkusen,34520,Doué,Abwehr,7,4 (2),"3,50",3750000,unbekannt
+Bayer 04 Leverkusen,33630,Oermann,Abwehr,3,1 (1),"3,00",390000,fallend (Staerke 2)
+Bayer 04 Leverkusen,33207,Tapsoba,Abwehr,54,13 (13),"4,15",7140000,steigend (Staerke 2)
+Bayer 04 Leverkusen,33744,Maza,Mittelfeld,84,12 (12),"7,00",14670000,unbekannt
+Bayer 04 Leverkusen,32080,J. Hofmann,Mittelfeld,25,8 (7),"3,57",2190000,fallend (Staerke 1)
+Bayer 04 Leverkusen,32129,Andrich,Mittelfeld,26,7 (6),"4,33",1220000,fallend (Staerke 3)
+Bayer 04 Leverkusen,34448,Eichhorn,Mittelfeld,0,-,-,3300000,steigend (Staerke 3)
+Bayer 04 Leverkusen,34289,Fernández,Mittelfeld,72,13 (13),"5,54",8550000,fallend (Staerke 1)
+Bayer 04 Leverkusen,33992,Aleix García,Mittelfeld,104,13 (13),"8,00",20580000,steigend (Staerke 3)
+Bayer 04 Leverkusen,33530,Tillman,Mittelfeld,40,12 (12),"3,33",4940000,fallend (Staerke 2)
+Bayer 04 Leverkusen,33853,Tella,Mittelfeld,29,7 (7),"4,14",5120000,unbekannt
+Bayer 04 Leverkusen,33827,Boniface,Sturm,5,2 (2),"2,50",570000,fallend (Staerke 2)
+Bayer 04 Leverkusen,34461,Moreira,Sturm,52,13 (13),"4,00",10120000,steigend (Staerke 5)
+Bayer 04 Leverkusen,33179,Schick,Sturm,117,12 (12),"9,75",18220000,fallend (Staerke 3)
+Bayer 04 Leverkusen,34311,Culbreath,Sturm,0,1 (0),-,640000,unbekannt
+Bayer 04 Leverkusen,34024,Terrier,Sturm,5,2 (2),"2,50",980000,steigend (Staerke 5)
+Bayer 04 Leverkusen,34285,Ben Seghir,Sturm,0,-,-,460000,fallend (Staerke 2)
+Bayer 04 Leverkusen,34234,Kofane,Sturm,32,8 (7),"4,57",5330000,steigend (Staerke 5)
+Bayer 04 Leverkusen,33122,Diaby,Sturm,40,10 (10),"4,00",10240000,fallend (Staerke 1)
+VfB Stuttgart,33747,Seimen,Torwart,37,8 (8),"4,63",2330000,fallend (Staerke 2)
+VfB Stuttgart,33401,M. Funk,Torwart,0,-,-,160000,unbekannt
+VfB Stuttgart,33342,Drljača,Torwart,0,-,-,160000,unbekannt
+VfB Stuttgart,32891,Bredlow,Torwart,20,5 (5),"4,00",490000,steigend (Staerke 3)
+VfB Stuttgart,34112,Jaquez,Abwehr,20,5 (5),"4,00",3100000,fallend (Staerke 1)
+VfB Stuttgart,34050,Al-Dakhil,Abwehr,-2,2 (2),"-1,00",420000,fallend (Staerke 1)
+VfB Stuttgart,34001,Hendriks,Abwehr,47,11 (11),"4,27",3030000,fallend (Staerke 5)
+VfB Stuttgart,32509,Mittelstädt,Abwehr,98,11 (11),"8,91",15390000,unbekannt
+VfB Stuttgart,32773,Zagadou,Abwehr,8,1 (1),"8,00",1060000,steigend (Staerke 5)
+VfB Stuttgart,34115,Jeltsch,Abwehr,47,11 (11),"4,27",4420000,steigend (Staerke 5)
+VfB Stuttgart,34197,Assignon,Abwehr,4,3 (2),"2,00",650000,steigend (Staerke 5)
+VfB Stuttgart,33850,Stergiou,Abwehr,1,1 (1),"1,00",220000,steigend (Staerke 2)
+VfB Stuttgart,32880,Vagnoman,Abwehr,46,7 (7),"6,57",4330000,fallend (Staerke 3)
+VfB Stuttgart,33552,Chabot,Abwehr,59,11 (10),"5,90",4750000,fallend (Staerke 1)
+VfB Stuttgart,34074,Malanga,Mittelfeld,0,-,-,160000,unbekannt
+VfB Stuttgart,34288,El Khannouss,Mittelfeld,81,13 (13),"6,23",12930000,steigend (Staerke 3)
+VfB Stuttgart,34488,Yigit,Mittelfeld,0,-,-,160000,unbekannt
+VfB Stuttgart,32492,Prömel,Mittelfeld,49,13 (11),"4,45",5050000,fallend (Staerke 3)
+VfB Stuttgart,34523,Spalt,Mittelfeld,9,4 (3),"3,00",2360000,fallend (Staerke 4)
+VfB Stuttgart,32830,Nartey,Mittelfeld,24,7 (7),"3,43",2650000,steigend (Staerke 1)
+VfB Stuttgart,33437,Stiller,Mittelfeld,40,10 (10),"4,00",9520000,steigend (Staerke 2)
+VfB Stuttgart,33411,Leweling,Mittelfeld,35,13 (13),"2,69",4600000,fallend (Staerke 2)
+VfB Stuttgart,32858,Führich,Mittelfeld,72,12 (12),"6,00",9600000,steigend (Staerke 4)
+VfB Stuttgart,33085,Karazor,Mittelfeld,22,8 (8),"2,75",2260000,steigend (Staerke 1)
+VfB Stuttgart,33832,Undav,Sturm,49,12 (12),"4,08",13590000,fallend (Staerke 1)
+VfB Stuttgart,34491,Sauer,Sturm,11,7 (6),"1,83",740000,fallend (Staerke 1)
+VfB Stuttgart,33311,Demirović,Sturm,54,13 (13),"4,15",7630000,fallend (Staerke 5)
+VfB Stuttgart,33557,Tiago Tomás,Sturm,15,6 (5),"3,00",2890000,steigend (Staerke 4)
+VfB Stuttgart,33718,Diehl,Sturm,0,-,-,160000,unbekannt
+VfB Stuttgart,33657,Pejčinović,Sturm,29,12 (11),"2,64",4800000,steigend (Staerke 3)
+TSG Hoffenheim,31489,Baumann,Torwart,54,13 (13),"4,15",2150000,steigend (Staerke 2)
+TSG Hoffenheim,33913,Petersson,Torwart,0,-,-,160000,unbekannt
+TSG Hoffenheim,33313,Philipp,Torwart,0,-,-,180000,unbekannt
+TSG Hoffenheim,34051,Gendrey,Abwehr,4,2 (1),"4,00",160000,unbekannt
+TSG Hoffenheim,34048,Hranáč,Abwehr,9,6 (6),"1,50",920000,steigend (Staerke 5)
+TSG Hoffenheim,34257,Coufal,Abwehr,58,12 (12),"4,83",8070000,steigend (Staerke 1)
+TSG Hoffenheim,34275,Hajdari,Abwehr,6,4 (4),"1,50",530000,fallend (Staerke 2)
+TSG Hoffenheim,34340,Engelns,Abwehr,0,-,-,180000,steigend (Staerke 1)
+TSG Hoffenheim,34446,Rots,Abwehr,32,11 (10),"3,20",3440000,steigend (Staerke 4)
+TSG Hoffenheim,34457,Dulic,Abwehr,0,-,-,160000,fallend (Staerke 1)
+TSG Hoffenheim,34487,Abraha,Abwehr,2,3 (2),"1,00",570000,fallend (Staerke 3)
+TSG Hoffenheim,33026,Kabak,Abwehr,43,10 (10),"4,30",3230000,steigend (Staerke 2)
+TSG Hoffenheim,32693,Bernardo,Abwehr,11,6 (6),"1,83",1950000,fallend (Staerke 4)
+TSG Hoffenheim,34532,Lässig,Abwehr,0,1 (0),-,240000,fallend (Staerke 1)
+TSG Hoffenheim,34213,Machida,Abwehr,50,11 (11),"4,55",4520000,fallend (Staerke 1)
+TSG Hoffenheim,34474,De Cat,Mittelfeld,2,2 (2),"1,00",680000,fallend (Staerke 2)
+TSG Hoffenheim,34242,Burger,Mittelfeld,45,10 (10),"4,50",5810000,steigend (Staerke 3)
+TSG Hoffenheim,34202,Avdullahu,Mittelfeld,64,13 (13),"4,92",5980000,fallend (Staerke 1)
+TSG Hoffenheim,34128,Lenz,Mittelfeld,0,3 (0),-,260000,fallend (Staerke 1)
+TSG Hoffenheim,34034,Prass,Mittelfeld,49,8 (8),"6,13",8630000,steigend (Staerke 2)
+TSG Hoffenheim,33857,Conté,Mittelfeld,54,11 (11),"4,91",5620000,fallend (Staerke 1)
+TSG Hoffenheim,32553,Kramarić,Mittelfeld,24,13 (11),"2,18",4330000,fallend (Staerke 2)
+TSG Hoffenheim,33058,K. Gjasula,Mittelfeld,0,-,-,250000,fallend (Staerke 2)
+TSG Hoffenheim,34533,Zor,Sturm,0,1 (0),-,200000,fallend (Staerke 1)
+TSG Hoffenheim,33270,Lemperle,Sturm,39,11 (11),"3,55",3870000,fallend (Staerke 1)
+TSG Hoffenheim,33507,Wimmer,Sturm,23,7 (7),"3,29",3500000,fallend (Staerke 2)
+TSG Hoffenheim,33536,Asllani,Sturm,61,11 (11),"5,55",12730000,steigend (Staerke 4)
+TSG Hoffenheim,33619,Hložek,Sturm,75,13 (13),"5,77",6510000,steigend (Staerke 2)
+TSG Hoffenheim,34336,Fields,Sturm,0,1 (0),-,160000,fallend (Staerke 1)
+TSG Hoffenheim,34294,Daghim,Sturm,52,13 (13),"4,00",5720000,steigend (Staerke 3)
+TSG Hoffenheim,33885,Moerstedt,Sturm,16,7 (6),"2,67",1060000,fallend (Staerke 2)
+TSG Hoffenheim,34540,Hencke,Sturm,0,-,-,180000,steigend (Staerke 1)
+Sport-Club Freiburg,33647,Backhaus,Torwart,51,13 (13),"3,92",2030000,steigend (Staerke 2)
+Sport-Club Freiburg,32506,Huth,Torwart,0,-,-,160000,unbekannt
+Sport-Club Freiburg,32656,F. Müller,Torwart,0,-,-,160000,unbekannt
+Sport-Club Freiburg,33815,Rosenfelder,Abwehr,10,5 (5),"2,00",550000,fallend (Staerke 2)
+Sport-Club Freiburg,33829,Makengo,Abwehr,46,11 (11),"4,18",5030000,steigend (Staerke 2)
+Sport-Club Freiburg,33947,Treu,Abwehr,55,12 (12),"4,58",6030000,fallend (Staerke 1)
+Sport-Club Freiburg,34020,Yılmaz,Abwehr,1,2 (1),"1,00",210000,fallend (Staerke 1)
+Sport-Club Freiburg,34021,Ogbus,Abwehr,0,-,-,230000,fallend (Staerke 1)
+Sport-Club Freiburg,32807,Lienhart,Abwehr,60,13 (13),"4,62",5990000,steigend (Staerke 3)
+Sport-Club Freiburg,32597,Kübler,Abwehr,31,11 (11),"2,82",1710000,steigend (Staerke 2)
+Sport-Club Freiburg,32579,Jung,Abwehr,0,-,-,160000,unbekannt
+Sport-Club Freiburg,32019,Günter,Abwehr,0,-,-,270000,fallend (Staerke 2)
+Sport-Club Freiburg,31910,Ginter,Abwehr,74,13 (13),"5,69",10330000,unbekannt
+Sport-Club Freiburg,34184,Suzuki,Mittelfeld,77,12 (12),"6,42",9770000,unbekannt
+Sport-Club Freiburg,34361,Tarnutzer,Mittelfeld,0,-,-,160000,unbekannt
+Sport-Club Freiburg,34437,Yamamoto,Mittelfeld,1,3 (2),"0,50",420000,steigend (Staerke 5)
+Sport-Club Freiburg,32961,Beste,Mittelfeld,65,12 (12),"5,42",6950000,fallend (Staerke 1)
+Sport-Club Freiburg,32071,Grifo,Mittelfeld,47,11 (10),"4,70",6640000,steigend (Staerke 5)
+Sport-Club Freiburg,33603,Y. Engelhardt,Mittelfeld,46,12 (12),"3,83",3170000,fallend (Staerke 3)
+Sport-Club Freiburg,33156,Osterhage,Mittelfeld,8,3 (3),"2,67",450000,fallend (Staerke 1)
+Sport-Club Freiburg,33008,Muslija,Mittelfeld,0,-,-,300000,fallend (Staerke 2)
+Sport-Club Freiburg,32398,M. Eggestein,Mittelfeld,79,13 (13),"6,08",8770000,unbekannt
+Sport-Club Freiburg,32861,Höler,Sturm,31,12 (10),"3,10",1810000,unbekannt
+Sport-Club Freiburg,34183,Irié,Sturm,29,10 (9),"3,22",2790000,unbekannt
+Sport-Club Freiburg,33783,Matanović,Sturm,102,13 (13),"7,85",18120000,steigend (Staerke 2)
+Sport-Club Freiburg,33629,Scherhant,Sturm,53,11 (11),"4,82",6570000,fallend (Staerke 4)
+Sport-Club Freiburg,34451,Goto,Sturm,34,12 (11),"3,09",1860000,fallend (Staerke 2)
+Eintracht Frankfurt,31458,Grahl,Torwart,0,-,-,160000,unbekannt
+Eintracht Frankfurt,33439,Atubolu,Torwart,62,13 (13),"4,77",2920000,steigend (Staerke 2)
+Eintracht Frankfurt,34073,Siljević,Torwart,0,-,-,160000,unbekannt
+Eintracht Frankfurt,33855,Kauã Santos,Torwart,0,-,-,200000,unbekannt
+Eintracht Frankfurt,34313,Kosugi,Abwehr,19,8 (8),"2,38",640000,fallend (Staerke 4)
+Eintracht Frankfurt,34490,Otávio,Abwehr,1,1 (1),"1,00",180000,fallend (Staerke 1)
+Eintracht Frankfurt,34511,Brassier,Abwehr,43,12 (12),"3,58",4400000,steigend (Staerke 1)
+Eintracht Frankfurt,34535,N. Scheller,Abwehr,0,-,-,180000,unbekannt
+Eintracht Frankfurt,34525,Etse,Abwehr,0,-,-,170000,unbekannt
+Eintracht Frankfurt,33869,Baum,Abwehr,30,12 (12),"2,50",3130000,steigend (Staerke 3)
+Eintracht Frankfurt,34221,Maluze,Abwehr,28,4 (4),"7,00",3880000,steigend (Staerke 5)
+Eintracht Frankfurt,33836,Collins,Abwehr,7,6 (6),"1,17",680000,fallend (Staerke 2)
+Eintracht Frankfurt,32836,Koch,Abwehr,58,12 (12),"4,83",4280000,fallend (Staerke 4)
+Eintracht Frankfurt,33856,Chaïbi,Mittelfeld,56,11 (11),"5,09",8260000,steigend (Staerke 4)
+Eintracht Frankfurt,34534,Iličević,Mittelfeld,5,5 (3),"1,67",2510000,fallend (Staerke 2)
+Eintracht Frankfurt,31572,Götze,Mittelfeld,15,9 (7),"2,14",1100000,fallend (Staerke 2)
+Eintracht Frankfurt,31743,Chandler,Mittelfeld,0,2 (1),"0,00",180000,unbekannt
+Eintracht Frankfurt,34493,Onyedika,Mittelfeld,53,13 (13),"4,08",5760000,unbekannt
+Eintracht Frankfurt,34008,Uzun,Mittelfeld,56,10 (10),"5,60",10020000,steigend (Staerke 1)
+Eintracht Frankfurt,34314,Arrhov,Mittelfeld,5,4 (3),"1,67",180000,fallend (Staerke 1)
+Eintracht Frankfurt,33335,Doan,Mittelfeld,26,11 (11),"2,36",3770000,steigend (Staerke 2)
+Eintracht Frankfurt,34019,O. Højlund,Mittelfeld,7,4 (4),"1,75",720000,fallend (Staerke 4)
+Eintracht Frankfurt,33383,Knauff,Mittelfeld,43,10 (10),"4,30",6900000,steigend (Staerke 2)
+Eintracht Frankfurt,33912,Aséko,Mittelfeld,38,11 (11),"3,45",3190000,fallend (Staerke 1)
+Eintracht Frankfurt,32948,Burkardt,Sturm,74,13 (13),"5,69",17890000,fallend (Staerke 3)
+Eintracht Frankfurt,34318,Amaimouni-Echghouyab,Sturm,12,7 (4),"3,00",1580000,steigend (Staerke 1)
+Eintracht Frankfurt,34465,Pimpong,Sturm,3,4 (2),"1,50",370000,fallend (Staerke 1)
+Eintracht Frankfurt,33214,Ngankam,Sturm,0,-,-,170000,unbekannt
+Eintracht Frankfurt,34316,Ebnoutalib,Sturm,82,13 (13),"6,31",18570000,steigend (Staerke 2)
+FC Augsburg,32877,Dahmen,Torwart,62,13 (13),"4,77",2730000,steigend (Staerke 1)
+FC Augsburg,33990,Labrović,Torwart,0,-,-,160000,fallend (Staerke 1)
+FC Augsburg,34363,Wisbereit,Torwart,0,-,-,160000,unbekannt
+FC Augsburg,34057,Matsima,Abwehr,40,10 (10),"4,00",4460000,steigend (Staerke 5)
+FC Augsburg,34106,Behrens,Abwehr,54,13 (13),"4,15",4250000,fallend (Staerke 3)
+FC Augsburg,34017,N. Banks,Abwehr,19,4 (4),"4,75",1860000,steigend (Staerke 1)
+FC Augsburg,33969,Suso,Abwehr,0,-,-,160000,unbekannt
+FC Augsburg,34351,Schnitzer,Abwehr,21,5 (5),"4,20",1760000,fallend (Staerke 2)
+FC Augsburg,34438,Brackelmann,Abwehr,38,10 (10),"3,80",3100000,fallend (Staerke 2)
+FC Augsburg,34510,Seol,Abwehr,16,10 (8),"2,00",820000,steigend (Staerke 4)
+FC Augsburg,34522,Bah,Abwehr,37,7 (7),"5,29",5250000,steigend (Staerke 2)
+FC Augsburg,32549,Gouweleeuw,Abwehr,12,8 (6),"2,00",1330000,unbekannt
+FC Augsburg,32546,Wolf,Abwehr,51,11 (11),"4,64",3710000,fallend (Staerke 1)
+FC Augsburg,34236,Massengo,Mittelfeld,38,10 (10),"3,80",2690000,steigend (Staerke 3)
+FC Augsburg,34171,Fellhauer,Mittelfeld,47,13 (13),"3,62",3100000,steigend (Staerke 1)
+FC Augsburg,34069,Sakar,Mittelfeld,0,-,-,160000,unbekannt
+FC Augsburg,34063,Claude-Maurice,Mittelfeld,44,9 (9),"4,89",7000000,fallend (Staerke 1)
+FC Augsburg,33211,Keitel,Mittelfeld,26,8 (8),"3,25",2800000,fallend (Staerke 1)
+FC Augsburg,33564,Kade,Mittelfeld,51,10 (10),"5,10",7130000,steigend (Staerke 3)
+FC Augsburg,33713,Ibrahimović,Mittelfeld,42,9 (9),"4,67",3510000,fallend (Staerke 2)
+FC Augsburg,33736,Kömür,Mittelfeld,43,12 (10),"4,30",2440000,steigend (Staerke 5)
+FC Augsburg,33808,Breithaupt,Mittelfeld,0,-,-,170000,unbekannt
+FC Augsburg,33997,Rieder,Mittelfeld,100,13 (13),"7,69",11410000,unbekannt
+FC Augsburg,34537,Husić,Mittelfeld,2,1 (1),"2,00",250000,steigend (Staerke 1)
+FC Augsburg,34344,Ogundu,Sturm,14,5 (3),"4,67",1090000,fallend (Staerke 2)
+FC Augsburg,34331,Ribeiro,Sturm,31,12 (11),"2,82",2580000,fallend (Staerke 2)
+FC Augsburg,34012,Mounié,Sturm,0,-,-,160000,unbekannt
+FC Augsburg,31958,Gregoritsch,Sturm,80,12 (12),"6,67",14970000,unbekannt
+1. FSV Mainz 05,34464,Kinzig,Torwart,0,-,-,160000,unbekannt
+1. FSV Mainz 05,31774,Schwolow,Torwart,20,5 (5),"4,00",250000,fallend (Staerke 1)
+1. FSV Mainz 05,32364,Zentner,Torwart,40,8 (8),"5,00",2200000,steigend (Staerke 2)
+1. FSV Mainz 05,31666,Bell,Abwehr,0,-,-,160000,fallend (Staerke 1)
+1. FSV Mainz 05,34454,Gruber,Abwehr,27,9 (9),"3,00",3590000,steigend (Staerke 2)
+1. FSV Mainz 05,34307,Potulski,Abwehr,24,11 (11),"2,18",1130000,fallend (Staerke 3)
+1. FSV Mainz 05,33577,Caci,Abwehr,90,13 (13),"6,92",9680000,unbekannt
+1. FSV Mainz 05,33478,Widmer,Abwehr,14,9 (8),"1,75",1620000,steigend (Staerke 3)
+1. FSV Mainz 05,34509,Nakuzola,Abwehr,8,4 (2),"4,00",330000,fallend (Staerke 2)
+1. FSV Mainz 05,31762,da Costa,Abwehr,35,13 (13),"2,69",2270000,steigend (Staerke 2)
+1. FSV Mainz 05,31959,Kohr,Abwehr,2,1 (1),"2,00",1110000,steigend (Staerke 5)
+1. FSV Mainz 05,32178,Mwene,Abwehr,35,11 (10),"3,50",1590000,fallend (Staerke 2)
+1. FSV Mainz 05,32786,Posch,Abwehr,25,11 (11),"2,27",3320000,steigend (Staerke 4)
+1. FSV Mainz 05,33093,Maloney,Mittelfeld,3,6 (2),"1,50",270000,steigend (Staerke 3)
+1. FSV Mainz 05,34467,Ruoppi,Mittelfeld,2,3 (2),"1,00",170000,unbekannt
+1. FSV Mainz 05,34231,Kawasaki,Mittelfeld,0,-,-,160000,unbekannt
+1. FSV Mainz 05,34009,Sano,Mittelfeld,56,13 (13),"4,31",5940000,fallend (Staerke 1)
+1. FSV Mainz 05,33356,Martel,Mittelfeld,21,10 (7),"3,00",2540000,steigend (Staerke 3)
+1. FSV Mainz 05,32395,Amiri,Mittelfeld,43,13 (13),"3,31",9920000,steigend (Staerke 1)
+1. FSV Mainz 05,33477,Lee,Mittelfeld,52,11 (11),"4,73",4670000,steigend (Staerke 1)
+1. FSV Mainz 05,33296,Nebel,Mittelfeld,5,7 (7),"0,71",3000000,fallend (Staerke 2)
+1. FSV Mainz 05,33135,S. Becker,Sturm,53,13 (13),"4,08",3550000,fallend (Staerke 3)
+1. FSV Mainz 05,33247,Silas,Sturm,0,-,-,590000,fallend (Staerke 2)
+1. FSV Mainz 05,34429,A. Haidara,Sturm,0,-,-,230000,fallend (Staerke 1)
+1. FSV Mainz 05,33070,Tietz,Sturm,82,13 (13),"6,31",11290000,steigend (Staerke 2)
+1. FSV Mainz 05,34158,Königsdörffer,Sturm,44,13 (13),"3,38",3360000,steigend (Staerke 5)
+1. FSV Mainz 05,33830,Hollerbach,Sturm,32,9 (8),"4,00",1870000,fallend (Staerke 4)
+1. FC Union Berlin,34032,Klaus,Torwart,0,-,-,160000,unbekannt
+1. FC Union Berlin,34527,Gagzow,Torwart,0,-,-,160000,unbekannt
+1. FC Union Berlin,34144,Raab,Torwart,-3,1 (1),"-3,00",160000,fallend (Staerke 1)
+1. FC Union Berlin,32921,Rönnow,Torwart,65,12 (12),"5,42",2090000,steigend (Staerke 2)
+1. FC Union Berlin,33995,Querfeld,Abwehr,20,7 (7),"2,86",2220000,steigend (Staerke 1)
+1. FC Union Berlin,33720,Juranović,Abwehr,10,3 (3),"3,33",380000,fallend (Staerke 2)
+1. FC Union Berlin,33669,Nsoki,Abwehr,0,-,-,230000,fallend (Staerke 1)
+1. FC Union Berlin,34214,Markgraf,Abwehr,0,-,-,170000,unbekannt
+1. FC Union Berlin,33567,Rothe,Abwehr,21,10 (10),"2,10",1850000,steigend (Staerke 5)
+1. FC Union Berlin,34061,Köhn,Abwehr,21,8 (8),"2,63",1660000,steigend (Staerke 2)
+1. FC Union Berlin,34455,Van Den Bosch,Abwehr,12,11 (11),"1,09",1360000,steigend (Staerke 3)
+1. FC Union Berlin,33096,Trimmel,Abwehr,5,7 (6),"0,83",540000,fallend (Staerke 2)
+1. FC Union Berlin,32801,Uduokhai,Abwehr,10,6 (6),"1,67",1110000,fallend (Staerke 1)
+1. FC Union Berlin,32311,M. Friedrich,Abwehr,14,5 (5),"2,80",1450000,fallend (Staerke 3)
+1. FC Union Berlin,34506,Aebischer,Mittelfeld,35,13 (13),"2,69",2480000,fallend (Staerke 1)
+1. FC Union Berlin,34191,Burcu,Mittelfeld,30,10 (10),"3,00",930000,steigend (Staerke 3)
+1. FC Union Berlin,34516,Imeri,Mittelfeld,21,7 (7),"3,00",1380000,fallend (Staerke 4)
+1. FC Union Berlin,34358,Güther,Mittelfeld,4,3 (2),"2,00",1670000,steigend (Staerke 5)
+1. FC Union Berlin,34528,Slišković,Mittelfeld,0,-,-,170000,unbekannt
+1. FC Union Berlin,32310,Haberer,Mittelfeld,50,13 (13),"3,85",3790000,steigend (Staerke 2)
+1. FC Union Berlin,32073,Khedira,Mittelfeld,16,10 (10),"1,60",740000,fallend (Staerke 2)
+1. FC Union Berlin,33821,Kemlein,Mittelfeld,10,11 (9),"1,11",610000,fallend (Staerke 1)
+1. FC Union Berlin,33550,Schäfer,Mittelfeld,54,13 (13),"4,15",6210000,steigend (Staerke 5)
+1. FC Union Berlin,33035,Jeong,Mittelfeld,33,13 (13),"2,54",1330000,fallend (Staerke 1)
+1. FC Union Berlin,33158,Skov,Mittelfeld,1,1 (1),"1,00",260000,unbekannt
+1. FC Union Berlin,32694,Burke,Sturm,17,8 (8),"2,13",1450000,fallend (Staerke 2)
+1. FC Union Berlin,34494,Latte Lath,Sturm,14,8 (7),"2,00",1540000,steigend (Staerke 5)
+1. FC Union Berlin,34452,Gray,Sturm,8,5 (5),"1,60",440000,fallend (Staerke 2)
+1. FC Union Berlin,34432,J. Friedrich,Sturm,0,-,-,160000,fallend (Staerke 1)
+1. FC Union Berlin,33616,Skarke,Sturm,35,12 (12),"2,92",1440000,fallend (Staerke 2)
+1. FC Union Berlin,34111,M. Ljubičić,Sturm,1,5 (3),"0,33",350000,steigend (Staerke 1)
+1. FC Union Berlin,34059,Ilić,Sturm,13,5 (5),"2,60",3210000,fallend (Staerke 2)
+Borussia M'gladbach,31618,Sippel,Torwart,0,-,-,160000,unbekannt
+Borussia M'gladbach,31693,Batz,Torwart,37,6 (6),"6,17",2620000,unbekannt
+Borussia M'gladbach,33306,Olschowsky,Torwart,0,-,-,160000,unbekannt
+Borussia M'gladbach,32654,Nicolas,Torwart,20,7 (7),"2,86",480000,fallend (Staerke 2)
+Borussia M'gladbach,34530,Schweers,Abwehr,3,1 (1),"3,00",160000,fallend (Staerke 1)
+Borussia M'gladbach,34187,Diks,Abwehr,15,11 (11),"1,36",2770000,fallend (Staerke 1)
+Borussia M'gladbach,34366,Herold,Abwehr,4,6 (6),"0,67",300000,fallend (Staerke 2)
+Borussia M'gladbach,34439,Konoplya,Abwehr,0,1 (1),"0,00",390000,fallend (Staerke 2)
+Borussia M'gladbach,34470,Leszczyński,Abwehr,5,3 (3),"1,67",700000,steigend (Staerke 4)
+Borussia M'gladbach,34492,Hashioka,Abwehr,9,6 (6),"1,50",440000,fallend (Staerke 2)
+Borussia M'gladbach,33778,Ullrich,Abwehr,12,8 (8),"1,50",420000,unbekannt
+Borussia M'gladbach,33601,Chiarodia,Abwehr,18,9 (9),"2,00",1690000,steigend (Staerke 3)
+Borussia M'gladbach,33592,Itakura,Abwehr,-8,7 (7),"-1,14",1070000,fallend (Staerke 2)
+Borussia M'gladbach,33258,Scally,Abwehr,64,13 (13),"4,92",4440000,fallend (Staerke 1)
+Borussia M'gladbach,34501,Nguefack,Mittelfeld,10,7 (7),"1,43",440000,fallend (Staerke 2)
+Borussia M'gladbach,34500,Fleck,Mittelfeld,3,2 (2),"1,50",320000,unbekannt
+Borussia M'gladbach,31985,Stöger,Mittelfeld,1,3 (3),"0,33",530000,unbekannt
+Borussia M'gladbach,34459,Uno,Mittelfeld,11,9 (9),"1,22",1230000,steigend (Staerke 2)
+Borussia M'gladbach,32771,Kühn,Mittelfeld,7,3 (2),"3,50",1430000,fallend (Staerke 4)
+Borussia M'gladbach,34435,Leopold,Mittelfeld,0,-,-,200000,unbekannt
+Borussia M'gladbach,33978,Sander,Mittelfeld,16,13 (13),"1,23",1380000,fallend (Staerke 1)
+Borussia M'gladbach,34342,Bolin,Mittelfeld,39,9 (9),"4,33",3340000,fallend (Staerke 1)
+Borussia M'gladbach,34270,Mohya,Mittelfeld,62,13 (13),"4,77",11400000,steigend (Staerke 5)
+Borussia M'gladbach,32931,Neuhaus,Mittelfeld,66,10 (10),"6,60",8110000,steigend (Staerke 3)
+Borussia M'gladbach,34186,Castrop,Mittelfeld,15,6 (6),"2,50",2650000,fallend (Staerke 1)
+Borussia M'gladbach,33817,Honorat,Sturm,42,9 (9),"4,67",5800000,fallend (Staerke 3)
+Borussia M'gladbach,33938,Machino,Sturm,45,11 (11),"4,09",4580000,steigend (Staerke 3)
+Borussia M'gladbach,34499,Danfa,Sturm,1,1 (1),"1,00",160000,unbekannt
+Borussia M'gladbach,32599,Kleindienst,Sturm,3,6 (5),"0,60",8060000,fallend (Staerke 1)
+Borussia M'gladbach,34447,Lidberg,Sturm,25,10 (9),"2,78",940000,fallend (Staerke 2)
+Borussia M'gladbach,32787,Hack,Sturm,22,10 (10),"2,20",2120000,steigend (Staerke 2)
+Hamburger SV,34502,Lahti,Torwart,0,-,-,160000,unbekannt
+Hamburger SV,34094,Dickes,Torwart,0,-,-,160000,unbekannt
+Hamburger SV,34334,Tangvik,Torwart,0,-,-,160000,unbekannt
+Hamburger SV,32629,Heuer Fernandes,Torwart,50,13 (13),"3,85",1840000,fallend (Staerke 1)
+Hamburger SV,34355,Lemke,Abwehr,10,7 (6),"1,67",1040000,fallend (Staerke 2)
+Hamburger SV,34354,Nandja,Abwehr,4,5 (5),"0,80",590000,fallend (Staerke 2)
+Hamburger SV,34514,El Ouahdi,Abwehr,33,11 (11),"3,00",3070000,steigend (Staerke 1)
+Hamburger SV,34521,Wolfe,Abwehr,17,12 (12),"1,42",1480000,fallend (Staerke 1)
+Hamburger SV,34258,Omari,Abwehr,29,10 (10),"2,90",1590000,fallend (Staerke 3)
+Hamburger SV,34526,Vušković,Abwehr,10,3 (3),"3,33",4730000,fallend (Staerke 5)
+Hamburger SV,34233,Capaldo,Abwehr,19,9 (9),"2,11",2720000,steigend (Staerke 1)
+Hamburger SV,34531,Bissi-Mouelle,Abwehr,0,1 (0),-,190000,fallend (Staerke 1)
+Hamburger SV,34148,Muheim,Abwehr,44,6 (6),"7,33",3880000,steigend (Staerke 5)
+Hamburger SV,32710,Torunarigha,Abwehr,5,6 (5),"1,00",520000,fallend (Staerke 2)
+Hamburger SV,33164,Bornauw,Abwehr,30,10 (10),"3,00",4360000,steigend (Staerke 5)
+Hamburger SV,34486,Nadir,Mittelfeld,13,4 (4),"3,25",580000,fallend (Staerke 1)
+Hamburger SV,32630,Jatta,Mittelfeld,7,4 (3),"2,33",350000,fallend (Staerke 2)
+Hamburger SV,34477,Adeline,Mittelfeld,31,12 (11),"2,82",2570000,steigend (Staerke 1)
+Hamburger SV,34337,Grønbæk,Mittelfeld,56,12 (12),"4,67",8190000,steigend (Staerke 1)
+Hamburger SV,33254,Pherai,Mittelfeld,0,-,-,160000,unbekannt
+Hamburger SV,33877,Amoako,Mittelfeld,10,5 (4),"2,50",430000,fallend (Staerke 3)
+Hamburger SV,34290,Sambi Lokonga,Mittelfeld,21,8 (7),"3,00",2860000,steigend (Staerke 2)
+Hamburger SV,33935,Remberg,Mittelfeld,13,5 (5),"2,60",460000,steigend (Staerke 5)
+Hamburger SV,34296,Fábio Vieira,Mittelfeld,39,10 (10),"3,90",10650000,steigend (Staerke 2)
+Hamburger SV,34508,Moffi,Sturm,35,13 (13),"2,69",2000000,fallend (Staerke 1)
+Hamburger SV,34483,Daka,Sturm,24,10 (10),"2,40",2000000,fallend (Staerke 2)
+Hamburger SV,32591,Poulsen,Sturm,30,7 (7),"4,29",1230000,unbekannt
+Hamburger SV,34249,Stange,Sturm,21,10 (10),"2,10",1250000,fallend (Staerke 2)
+Hamburger SV,34156,Røssing-Lelesiit,Sturm,21,8 (7),"3,00",2540000,fallend (Staerke 3)
+Hamburger SV,34541,von Diczelski,Sturm,0,1 (0),-,200000,unbekannt
+1. FC Köln,31634,Zieler,Torwart,7,1 (1),"7,00",780000,steigend (Staerke 5)
+1. FC Köln,33495,Köbbing,Torwart,0,-,-,160000,unbekannt
+1. FC Köln,34485,James,Torwart,0,-,-,230000,steigend (Staerke 3)
+1. FC Köln,32356,Schwäbe,Torwart,67,12 (12),"5,58",1870000,fallend (Staerke 2)
+1. FC Köln,32744,Hübers,Abwehr,0,-,-,160000,unbekannt
+1. FC Köln,34323,Simpson-Pusey,Abwehr,59,13 (13),"4,54",4990000,steigend (Staerke 1)
+1. FC Köln,34287,Castro-Montes,Abwehr,21,8 (7),"3,00",530000,fallend (Staerke 2)
+1. FC Köln,34267,van den Berg,Abwehr,0,-,-,160000,unbekannt
+1. FC Köln,34241,Sebulonsen,Abwehr,35,10 (10),"3,50",3260000,fallend (Staerke 2)
+1. FC Köln,34475,G. Mensah,Abwehr,9,5 (5),"1,80",410000,steigend (Staerke 1)
+1. FC Köln,34135,Schmied,Abwehr,28,8 (6),"4,67",1540000,fallend (Staerke 3)
+1. FC Köln,34469,Lochoshvili,Abwehr,38,11 (11),"3,45",2290000,steigend (Staerke 1)
+1. FC Köln,32919,Sosa,Abwehr,54,10 (10),"5,40",11140000,steigend (Staerke 2)
+1. FC Köln,32881,Maina,Mittelfeld,52,13 (13),"4,00",3890000,steigend (Staerke 2)
+1. FC Köln,33130,Krauß,Mittelfeld,65,13 (13),"5,00",6340000,fallend (Staerke 1)
+1. FC Köln,34196,Jóhannesson,Mittelfeld,41,13 (13),"3,15",2330000,steigend (Staerke 2)
+1. FC Köln,33157,Skhiri,Mittelfeld,20,5 (5),"4,00",1380000,steigend (Staerke 5)
+1. FC Köln,34484,Okon-Engstler,Mittelfeld,35,11 (10),"3,50",3250000,steigend (Staerke 4)
+1. FC Köln,34497,Neves,Mittelfeld,0,-,-,160000,fallend (Staerke 1)
+1. FC Köln,34512,Moore,Mittelfeld,53,12 (12),"4,42",6780000,steigend (Staerke 5)
+1. FC Köln,34504,Dallinga,Sturm,16,3 (3),"5,33",620000,fallend (Staerke 2)
+1. FC Köln,34480,Heskey,Sturm,7,6 (5),"1,40",490000,fallend (Staerke 3)
+1. FC Köln,34141,M. El Mala,Sturm,15,4 (4),"3,75",1370000,fallend (Staerke 1)
+1. FC Köln,34140,Rondić,Sturm,2,2 (1),"2,00",160000,unbekannt
+1. FC Köln,34139,S. El Mala,Sturm,58,12 (12),"4,83",11950000,fallend (Staerke 1)
+1. FC Köln,33263,Ache,Sturm,33,7 (7),"4,71",4760000,steigend (Staerke 2)
+1. FC Köln,33185,Thielmann,Sturm,23,8 (7),"3,29",1450000,steigend (Staerke 2)
+1. FC Köln,33139,Bülter,Sturm,54,12 (10),"5,40",5200000,unbekannt
+1. FC Köln,32206,Waldschmidt,Sturm,8,6 (5),"1,60",310000,fallend (Staerke 1)
+1. FC Köln,34542,Yacobi,Sturm,0,1 (0),-,160000,unbekannt
+SV Werder Bremen,33986,Kolke,Torwart,0,-,-,160000,unbekannt
+SV Werder Bremen,34473,Schlager,Torwart,0,-,-,240000,fallend (Staerke 2)
+SV Werder Bremen,34251,Smarkalev,Torwart,0,-,-,160000,unbekannt
+SV Werder Bremen,34274,Hein,Torwart,68,13 (13),"5,23",2870000,fallend (Staerke 1)
+SV Werder Bremen,33224,Pieper,Abwehr,59,13 (13),"4,54",4910000,fallend (Staerke 2)
+SV Werder Bremen,33858,Deman,Abwehr,41,12 (12),"3,42",2670000,fallend (Staerke 5)
+SV Werder Bremen,34245,Schmetgens,Abwehr,21,11 (9),"2,33",2100000,steigend (Staerke 5)
+SV Werder Bremen,34472,Wójcik,Abwehr,14,6 (4),"3,50",600000,steigend (Staerke 2)
+SV Werder Bremen,31929,Weiser,Abwehr,30,8 (8),"3,75",3580000,fallend (Staerke 5)
+SV Werder Bremen,32120,Stark,Abwehr,0,-,-,210000,fallend (Staerke 1)
+SV Werder Bremen,32754,Friedl,Abwehr,55,13 (13),"4,23",3320000,fallend (Staerke 3)
+SV Werder Bremen,34517,Ndiaye,Abwehr,0,-,-,200000,fallend (Staerke 1)
+SV Werder Bremen,33288,Agu,Abwehr,0,-,-,610000,steigend (Staerke 1)
+SV Werder Bremen,33772,Arthur,Abwehr,35,11 (11),"3,18",2930000,fallend (Staerke 1)
+SV Werder Bremen,34463,Stalmach,Mittelfeld,24,8 (6),"4,00",910000,fallend (Staerke 2)
+SV Werder Bremen,34152,Reis,Mittelfeld,59,13 (13),"4,54",5800000,fallend (Staerke 2)
+SV Werder Bremen,33896,Alvero,Mittelfeld,0,-,-,160000,unbekannt
+SV Werder Bremen,33835,Lynen,Mittelfeld,13,6 (6),"2,17",1880000,unbekannt
+SV Werder Bremen,34529,Soylu,Mittelfeld,0,-,-,170000,unbekannt
+SV Werder Bremen,33640,Stage,Mittelfeld,0,-,-,5430000,steigend (Staerke 2)
+SV Werder Bremen,34513,Regeer,Mittelfeld,61,12 (12),"5,08",5800000,fallend (Staerke 3)
+SV Werder Bremen,34442,Chuki,Mittelfeld,48,13 (13),"3,69",4670000,steigend (Staerke 2)
+SV Werder Bremen,34471,Erevbenagie,Sturm,12,7 (5),"2,40",680000,fallend (Staerke 2)
+SV Werder Bremen,34430,Quetant,Sturm,0,-,-,440000,steigend (Staerke 1)
+SV Werder Bremen,34244,Musah,Sturm,5,3 (3),"1,67",230000,steigend (Staerke 1)
+SV Werder Bremen,33923,Grüll,Sturm,67,11 (11),"6,09",6680000,fallend (Staerke 2)
+SV Werder Bremen,33741,Topp,Sturm,0,-,-,270000,steigend (Staerke 2)
+SV Werder Bremen,33687,Njinmah,Sturm,26,4 (4),"6,50",3910000,steigend (Staerke 2)
+SV Werder Bremen,33520,Itten,Sturm,15,10 (8),"1,88",730000,steigend (Staerke 2)
+SV Werder Bremen,33364,Dinkçi,Sturm,53,13 (12),"4,42",6480000,fallend (Staerke 2)
+SV Werder Bremen,31916,Füllkrug,Sturm,114,13 (13),"8,77",21570000,unbekannt
+FC Schalke 04,34369,Siebeking,Torwart,0,-,-,160000,unbekannt
+FC Schalke 04,31874,Karius,Torwart,63,13 (13),"4,85",2880000,fallend (Staerke 1)
+FC Schalke 04,32225,K. Müller,Torwart,5,1 (1),"5,00",260000,fallend (Staerke 2)
+FC Schalke 04,34371,Kuruçay,Abwehr,56,13 (13),"4,31",4430000,unbekannt
+FC Schalke 04,34376,V. Becker,Abwehr,27,11 (11),"2,45",2690000,steigend (Staerke 2)
+FC Schalke 04,33843,Gosens,Abwehr,49,11 (11),"4,45",5360000,steigend (Staerke 5)
+FC Schalke 04,33831,Wöber,Abwehr,17,6 (6),"2,83",420000,fallend (Staerke 1)
+FC Schalke 04,34377,Gantenbein,Abwehr,17,4 (4),"4,25",670000,fallend (Staerke 3)
+FC Schalke 04,34372,Katić,Abwehr,53,13 (13),"4,08",3440000,steigend (Staerke 3)
+FC Schalke 04,33184,T. Becker,Abwehr,27,9 (9),"3,00",1320000,steigend (Staerke 4)
+FC Schalke 04,34392,Ayhan,Abwehr,-2,8 (7),"-0,29",1010000,steigend (Staerke 1)
+FC Schalke 04,34379,Schallenberg,Mittelfeld,-2,3 (3),"-0,67",200000,fallend (Staerke 1)
+FC Schalke 04,34383,Bachmann,Mittelfeld,8,4 (3),"2,67",560000,steigend (Staerke 3)
+FC Schalke 04,34391,El-Faouzi,Mittelfeld,20,12 (12),"1,67",2170000,steigend (Staerke 5)
+FC Schalke 04,34434,Vozar,Mittelfeld,0,1 (1),"0,00",180000,fallend (Staerke 1)
+FC Schalke 04,34382,Aouchiche,Mittelfeld,52,12 (12),"4,33",3600000,fallend (Staerke 5)
+FC Schalke 04,34450,Tanaka,Mittelfeld,25,10 (9),"2,78",960000,fallend (Staerke 3)
+FC Schalke 04,32190,Karaman,Mittelfeld,49,11 (11),"4,45",4770000,steigend (Staerke 5)
+FC Schalke 04,33678,Dina Ebimbe,Mittelfeld,33,10 (9),"3,67",1040000,fallend (Staerke 4)
+FC Schalke 04,32490,Porath,Mittelfeld,0,-,-,170000,unbekannt
+FC Schalke 04,33453,D. Ljubičić,Mittelfeld,22,9 (9),"2,44",2300000,unbekannt
+FC Schalke 04,33300,Hwang,Sturm,46,11 (11),"4,18",3830000,steigend (Staerke 5)
+FC Schalke 04,34389,E. Højlund,Sturm,0,-,-,160000,unbekannt
+FC Schalke 04,34387,Sylla,Sturm,20,8 (8),"2,50",2420000,steigend (Staerke 5)
+FC Schalke 04,33465,Lasme,Sturm,0,1 (0),-,160000,fallend (Staerke 1)
+FC Schalke 04,33802,Adamu,Sturm,22,11 (10),"2,20",1230000,fallend (Staerke 3)
+FC Schalke 04,31145,Džeko,Sturm,22,11 (10),"2,20",1390000,fallend (Staerke 2)
+SV Elversberg,34167,Lehmann,Torwart,0,-,-,160000,unbekannt
+SV Elversberg,34445,Etringer,Torwart,0,-,-,160000,unbekannt
+SV Elversberg,34166,Boss,Torwart,0,-,-,160000,unbekannt
+SV Elversberg,34165,Kristof,Torwart,43,13 (13),"3,31",1450000,steigend (Staerke 5)
+SV Elversberg,34169,Le Joncour,Abwehr,5,2 (2),"2,50",440000,fallend (Staerke 2)
+SV Elversberg,34170,Rohr,Abwehr,57,13 (13),"4,38",4050000,steigend (Staerke 3)
+SV Elversberg,34393,Seifert,Abwehr,0,-,-,160000,unbekannt
+SV Elversberg,34394,Mickelson,Abwehr,11,5 (5),"2,20",270000,fallend (Staerke 1)
+SV Elversberg,34395,Gyamerah,Abwehr,13,8 (8),"1,63",590000,fallend (Staerke 3)
+SV Elversberg,34396,Keidel,Abwehr,61,13 (13),"4,69",5690000,steigend (Staerke 2)
+SV Elversberg,34482,Sirch,Abwehr,19,12 (11),"1,73",1070000,steigend (Staerke 2)
+SV Elversberg,34168,Pinckert,Abwehr,41,13 (13),"3,15",2910000,unbekannt
+SV Elversberg,33451,Günther,Abwehr,43,13 (13),"3,31",2780000,steigend (Staerke 2)
+SV Elversberg,34153,Poręba,Mittelfeld,37,13 (13),"2,85",2090000,unbekannt
+SV Elversberg,34427,Onyeka,Mittelfeld,54,11 (10),"5,40",6100000,steigend (Staerke 5)
+SV Elversberg,34397,Condé,Mittelfeld,2,6 (2),"1,00",160000,unbekannt
+SV Elversberg,33996,Krattenmacher,Mittelfeld,69,13 (13),"5,31",6000000,steigend (Staerke 1)
+SV Elversberg,34215,Darvich,Mittelfeld,13,7 (7),"1,86",910000,steigend (Staerke 1)
+SV Elversberg,34176,Schmahl,Mittelfeld,8,5 (4),"2,00",520000,fallend (Staerke 3)
+SV Elversberg,34016,Campbell,Sturm,34,10 (10),"3,40",1580000,fallend (Staerke 3)
+SV Elversberg,34180,Schnellbacher,Sturm,3,3 (2),"1,50",190000,fallend (Staerke 1)
+SV Elversberg,33820,Futkeu,Sturm,52,10 (10),"5,20",5380000,steigend (Staerke 5)
+SV Elversberg,34177,Zimmerschied,Sturm,11,4 (4),"2,75",1920000,steigend (Staerke 5)
+SV Elversberg,34399,Adam,Sturm,6,8 (3),"2,00",270000,fallend (Staerke 1)
+SV Elversberg,34090,Mokwa,Sturm,30,13 (13),"2,31",1630000,fallend (Staerke 4)
+SV Elversberg,33398,Petkov,Sturm,64,13 (13),"4,92",5330000,steigend (Staerke 5)
+SV Elversberg,33072,Pfeiffer,Sturm,0,-,-,160000,unbekannt
+SC Paderborn,34400,Pruhs,Torwart,0,-,-,160000,unbekannt
+SC Paderborn,33397,Noll,Torwart,82,13 (13),"6,31",4390000,steigend (Staerke 1)
+SC Paderborn,33140,Schubert,Torwart,0,-,-,160000,unbekannt
+SC Paderborn,34440,Lippmann,Abwehr,4,5 (4),"1,00",630000,steigend (Staerke 5)
+SC Paderborn,34405,Zobel,Abwehr,0,-,-,170000,unbekannt
+SC Paderborn,34443,Awortwie-Grant,Abwehr,0,-,-,170000,unbekannt
+SC Paderborn,34403,Hoffmeier,Abwehr,0,-,-,160000,unbekannt
+SC Paderborn,34402,T. Scheller,Abwehr,69,13 (13),"5,31",5540000,steigend (Staerke 4)
+SC Paderborn,34401,Hansen,Abwehr,52,13 (13),"4,00",3720000,fallend (Staerke 1)
+SC Paderborn,31586,F. Götze,Abwehr,37,8 (7),"5,29",2770000,steigend (Staerke 2)
+SC Paderborn,34460,ter Horst,Abwehr,49,12 (12),"4,08",2750000,steigend (Staerke 1)
+SC Paderborn,34456,Obermair,Mittelfeld,58,12 (12),"4,83",4240000,unbekannt
+SC Paderborn,34436,Baack,Mittelfeld,29,10 (10),"2,90",1850000,unbekannt
+SC Paderborn,34414,Mohr,Mittelfeld,2,2 (1),"2,00",300000,steigend (Staerke 2)
+SC Paderborn,34412,R. Müller,Mittelfeld,14,6 (6),"2,33",1770000,unbekannt
+SC Paderborn,34411,Sticker,Mittelfeld,17,7 (5),"3,40",500000,fallend (Staerke 2)
+SC Paderborn,34410,Curda,Mittelfeld,59,12 (12),"4,92",2980000,fallend (Staerke 5)
+SC Paderborn,34409,Gayret,Mittelfeld,0,-,-,160000,unbekannt
+SC Paderborn,34408,Klaas,Mittelfeld,0,-,-,160000,unbekannt
+SC Paderborn,34406,Castañeda,Mittelfeld,65,13 (13),"5,00",6620000,steigend (Staerke 3)
+SC Paderborn,33666,Ulrich,Mittelfeld,19,11 (11),"1,73",1060000,fallend (Staerke 1)
+SC Paderborn,34107,Đurić,Mittelfeld,0,1 (1),"0,00",160000,unbekannt
+SC Paderborn,34232,Zeitler,Sturm,22,5 (5),"4,40",1820000,steigend (Staerke 5)
+SC Paderborn,32087,Michel,Sturm,10,2 (2),"5,00",650000,fallend (Staerke 2)
+SC Paderborn,33219,Batista Meier,Sturm,10,4 (4),"2,50",650000,steigend (Staerke 1)
+SC Paderborn,34419,Marino,Sturm,53,13 (13),"4,08",4080000,unbekannt
+SC Paderborn,34418,Millgramm,Sturm,0,-,-,170000,unbekannt
+SC Paderborn,34416,Eickel,Sturm,0,-,-,170000,unbekannt
+SC Paderborn,33600,Pieringer,Sturm,26,11 (11),"2,36",1470000,unbekannt
+SC Paderborn,33570,Vidović,Sturm,43,12 (12),"3,58",2650000,fallend (Staerke 2)
+SC Paderborn,33365,Tigges,Sturm,48,12 (11),"4,36",3400000,unbekannt
+SC Paderborn,34216,Philippe,Sturm,25,10 (8),"3,13",680000,unbekannt
