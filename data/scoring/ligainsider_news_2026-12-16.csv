@@ -18,7 +18,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34357,Osmani,1. FC Bayern München,,,0,0,0
 34466,Saibari,1. FC Bayern München,Bayern hofft auf Saibari-Come­back Ende Januar,https://www.ligainsider.de/ismael-saibari_25609/bayern-hofft-auf-saibari-comeback-ende-januar-422055/,1,0,0
 34207,Santos Daiber,1. FC Bayern München,Santos Daiber fehlt angeschlagen,https://www.ligainsider.de/david-santos-daiber_38573/santos-daiber-fehlt-angeschlagen-419462/,0,0,0
-34206,Karl,1. FC Bayern München,Kompany sieht Karl in wichtiger Entwicklungspha­se,https://www.ligainsider.de/lennart-karl_38411/kompany-sieht-karl-in-wichtiger-entwicklungsphase-421414/,0,0,0
+34206,Karl,1. FC Bayern München,FC Bayern stellt Karls Zukunft auf den Prüfstand,https://www.ligainsider.de/lennart-karl_38411/fc-bayern-stellt-karls-zukunft-auf-den-pruefstand-422198/,1,0,0
 34321,Bara,1. FC Bayern München,Ndiaye feiert Kader-Come­back gegen Köln,https://www.ligainsider.de/bara-sapoko-ndiaye_38779/ndiaye-feiert-kader-comeback-gegen-koeln-420960/,0,0,0
 33854,Pavlović,1. FC Bayern München,Pavlović wächst beim FC Bayern in eine Führungsrol­le,https://www.ligainsider.de/aleksandar-pavlovic_35918/pavlovi-waechst-beim-fc-bayern-in-eine-fuehrungsrolle-421795/,0,0,0
 33504,Bischof,1. FC Bayern München,Bischof zwischen Lehrgeld und Führungsrol­le,https://www.ligainsider.de/tom-bischof_26133/bischof-zwischen-lehrgeld-und-fuehrungsrolle-422141/,1,0,0
@@ -33,7 +33,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 32696,Gnabry,1. FC Bayern München,Gnabry gibt Comeback gegen Hoffenheim,https://www.ligainsider.de/serge-gnabry_4815/gnabry-gibt-comeback-gegen-hoffenheim-422132/,3,0,0
 33539,Ostrzinski,Borussia Dortmund,Klub-WM: Das ist der Kader von Borussia Dortmund,https://www.ligainsider.de/silas-ostrzinski_27269/klub-wm-das-ist-der-kader-von-borussia-dortmund-379345/,0,0,0
 31988,Drewes,Borussia Dortmund,Offiziell: Dortmund verstärkt Torwart-Team mit Bochums Drewes,https://www.ligainsider.de/patrick-drewes_1981/offiziell-dortmund-verstaerkt-torwart-team-mit-bochums-drewes-380044/,0,0,0
-32638,Kobel,Borussia Dortmund,BVB verkündet Ko­bel-Ausfall bis zur Winterpause,https://www.ligainsider.de/gregor-kobel_9357/bvb-verkuendet-kobel-ausfall-bis-zur-winterpause-421943/,1,0,0
+32638,Kobel,Borussia Dortmund,BVB will Kobel langfristig halten – Ausgang offen,https://www.ligainsider.de/gregor-kobel_9357/bvb-will-kobel-langfristig-halten-ndash-ausgang-offen-422203/,2,0,0
 32841,Meyer,Borussia Dortmund,Meyer fällt aus: BVB-Kader gegen Bayer 04,https://www.ligainsider.de/alexander-meyer_14604/meyer-faellt-aus-bvb-kader-gegen-bayer-04-421374/,0,0,0
 34084,Mané,Borussia Dortmund,Kovač lobt Mané – Belas­tungssteue­rung im Blick,https://www.ligainsider.de/filippo-mane_37067/kova-lobt-mane-ndash-belastungssteuerung-im-blick-421952/,3,0,0
 34114,Svensson,Borussia Dortmund,Svensson vor Rückkehr in den BVB-Kader,https://www.ligainsider.de/daniel-svensson_38304/svensson-vor-rueckkehr-in-den-bvb-kader-422061/,4,0,0
@@ -42,7 +42,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34422,Gadou,Borussia Dortmund,„Alle Zeit der Welt“: Kovač setzt auf Gadou,https://www.ligainsider.de/joane-gadou_37021/bdquo-alle-zeit-der-welt-ldquo-kova-setzt-auf-gadou-421264/,0,0,0
 34423,Prates,Borussia Dortmund,Prates befindet sich beim BVB in schwieriger Lage,https://www.ligainsider.de/kaua-prates_38741/prates-befindet-sich-beim-bvb-in-schwieriger-lage-420862/,0,0,0
 31935,Can,Borussia Dortmund,Cans Comeback verzögert sich leicht,https://www.ligainsider.de/emre-can_1812/cans-comeback-verzoegert-sich-leicht-422182/,1,0,0
-32452,Anton,Borussia Dortmund,BVB steht vor Vertragsverlänge­rung mit Anton,https://www.ligainsider.de/waldemar-anton_5837/bvb-steht-vor-vertragsverlaengerung-mit-anton-422166/,5,0,0
+32452,Anton,Borussia Dortmund,Durchbruch: Anton verlängert beim BVB,https://www.ligainsider.de/waldemar-anton_5837/durchbruch-anton-verlaengert-beim-bvb-422204/,6,0,0
 33167,Bensebaini,Borussia Dortmund,Ryersons Comeback wird zum Kraftakt,https://www.ligainsider.de/julian-ryerson_18478/ryersons-comeback-wird-zum-kraftakt-421933/,1,0,0
 33141,Ryerson,Borussia Dortmund,Ryersons Comeback wird zum Kraftakt,https://www.ligainsider.de/julian-ryerson_18478/ryersons-comeback-wird-zum-kraftakt-421933/,1,0,0
 33038,N. Schlotterbeck,Borussia Dortmund,,,0,0,0
@@ -69,7 +69,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34431,Koné,RB Leipzig,Koné rückt gegen Köln in die Startelf,https://www.ligainsider.de/abdoul-kone_38801/kone-rueckt-gegen-koeln-in-die-startelf-422037/,1,0,1
 31846,W. Orbán,RB Leipzig,,,0,0,0
 33848,Finkgräfe,RB Leipzig,,,0,0,0
-33837,Lukeba,RB Leipzig,Lukeba droht auch Dortmund-Spiel zu verpassen,https://www.ligainsider.de/castello-lukeba_27079/lukeba-droht-auch-dortmund-spiel-zu-verpassen-422126/,2,0,0
+33837,Lukeba,RB Leipzig,Luke­ba-Rückkehr gegen BVB nicht aus­geschlos­sen,https://www.ligainsider.de/castello-lukeba_27079/lukeba-rueckkehr-gegen-bvb-nicht-ausgeschlossen-422212/,3,0,0
 33436,Raum,RB Leipzig,Schriftli­ches Angebot liegt vor: Raum zögert noch,https://www.ligainsider.de/david-raum_12557/schriftliches-angebot-liegt-vor-raum-zoegert-noch-421446/,0,0,0
 32461,Henrichs,RB Leipzig,Baku und Gruda harmonieren immer besser,https://www.ligainsider.de/ridle-baku_15835/baku-und-gruda-harmonieren-immer-besser-421878/,1,0,0
 32581,Klostermann,RB Leipzig,RB-Abwehr: Kein Vorbekommen an Orbán und Lukeba,https://www.ligainsider.de/willi-orban_1667/rb-abwehr-kein-vorbekommen-an-orban-und-lukeba-420917/,0,0,0
@@ -100,7 +100,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34272,Badé,Bayer 04 Leverkusen,Badé kehrt gegen Marseille zurück,https://www.ligainsider.de/loic-bade_35823/bade-kehrt-gegen-marseille-zurueck-420292/,0,0,0
 34217,Quansah,Bayer 04 Leverkusen,Leverkusen schiebt Quan­sah-Wechsel einen Riegel vor,https://www.ligainsider.de/jarell-quansah_36489/leverkusen-schiebt-quansah-wechsel-einen-riegel-vor-422167/,2,1,0
 34520,Doué,Bayer 04 Leverkusen,„Er hat viel gelernt“: Doué ist bereit für mehr,https://www.ligainsider.de/guela-doue_35433/bdquo-er-hat-viel-gelernt-ldquo-doue-ist-bereit-fuer-mehr-421657/,0,0,0
-33630,Oermann,Bayer 04 Leverkusen,Oer­mann-Lei­he zum VfL Wolfsburg auf der Zielgeraden,https://www.ligainsider.de/tim-oermann_26552/oermann-leihe-zum-vfl-wolfsburg-auf-der-zielgeraden-422192/,1,0,0
+33630,Oermann,Bayer 04 Leverkusen,Einigung erzielt: Oermann vor Wolfsburg-Wechsel,https://www.ligainsider.de/tim-oermann_26552/einigung-erzielt-oermann-vor-wolfsburg-wechsel-422200/,2,1,0
 33207,Tapsoba,Bayer 04 Leverkusen,Doué vor Kader-Come­back gegen Dinamo Zagreb,https://www.ligainsider.de/guela-doue_35433/doue-vor-kader-comeback-gegen-dinamo-zagreb-421164/,0,0,0
 33744,Maza,Bayer 04 Leverkusen,Maza reift bei Bayer zum Führungsspie­ler,https://www.ligainsider.de/ibrahim-maza_35905/maza-reift-bei-bayer-zum-fuehrungsspieler-421462/,0,0,0
 32080,J. Hofmann,Bayer 04 Leverkusen,,,0,0,0
@@ -178,7 +178,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 33619,Hložek,TSG Hoffenheim,Vor S04: Per­sonal-La­ge bei der TSG klärt sich kurzfristig,https://www.ligainsider.de/adam-hlozek_24095/vor-s04-personal-lage-bei-der-tsg-klaert-sich-kurzfristig-420419/,0,0,0
 34336,Fields,TSG Hoffenheim,TSG-Talent Fields feiert Bun­des­li­ga-Debüt,https://www.ligainsider.de/jykese-fields_38803/tsg-talent-fields-feiert-bundesliga-debuet-420086/,0,0,0
 34294,Daghim,TSG Hoffenheim,Nach starkem Start: Daghim steckt im Formtief,https://www.ligainsider.de/adam-daghim_37622/nach-starkem-start-daghim-steckt-im-formtief-421531/,0,0,0
-33885,Moerstedt,TSG Hoffenheim,Ilzer wechselt den Sieg ein und lobt seine Joker,https://www.ligainsider.de/max-moerstedt_36318/ilzer-wechselt-den-sieg-ein-und-lobt-seine-joker-421250/,0,0,0
+33885,Moerstedt,TSG Hoffenheim,Moerstedt im Fokus mehrerer Bun­des­li­ga-Klubs,https://www.ligainsider.de/max-moerstedt_36318/moerstedt-im-fokus-mehrerer-bundesliga-klubs-422211/,1,0,0
 34540,Hencke,TSG Hoffenheim,Hoffenheim verlängert mit Hencke,https://www.ligainsider.de/oskar-hencke_38964/hoffenheim-verlaengert-mit-hencke-421094/,0,0,0
 33647,Backhaus,Sport-Club Freiburg,Schuster gibt grünes Licht für Backhaus-Ein­satz,https://www.ligainsider.de/mio-backhaus_27467/schuster-gibt-gruenes-licht-fuer-backhaus-einsatz-420913/,0,0,0
 32506,Huth,Sport-Club Freiburg,Huth verlängert in Freiburg,https://www.ligainsider.de/jannik-huth_6540/huth-verlaengert-in-freiburg-413838/,0,0,0
@@ -218,14 +218,14 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34525,Etse,Eintracht Frankfurt,,,0,0,0
 33869,Baum,Eintracht Frankfurt,Baum und Knauff spielen sich bei Hütter fest,https://www.ligainsider.de/elias-baum_35727/baum-und-knauff-spielen-sich-bei-huetter-fest-421427/,0,0,0
 34221,Maluze,Eintracht Frankfurt,Hütter peilt Koch-Come­back nach der Winterpause an,https://www.ligainsider.de/robin-koch_12490/huetter-peilt-koch-comeback-nach-der-winterpause-an-422119/,2,0,0
-33836,Collins,Eintracht Frankfurt,Baum und Knauff spielen sich bei Hütter fest,https://www.ligainsider.de/elias-baum_35727/baum-und-knauff-spielen-sich-bei-huetter-fest-421427/,0,0,0
+33836,Collins,Eintracht Frankfurt,Frankfurt zeigt sich offen für Col­lins-Abgang,https://www.ligainsider.de/nnamdi-collins_24116/frankfurt-zeigt-sich-offen-fuer-collins-abgang-422215/,1,0,0
 32836,Koch,Eintracht Frankfurt,Hütter peilt Koch-Come­back nach der Winterpause an,https://www.ligainsider.de/robin-koch_12490/huetter-peilt-koch-comeback-nach-der-winterpause-an-422119/,2,0,0
 33856,Chaïbi,Eintracht Frankfurt,Chaïbi nimmt am Teamtraining teil,https://www.ligainsider.de/fares-chaibi_35910/chaibi-nimmt-am-teamtraining-teil-421859/,0,0,0
 34534,Iličević,Eintracht Frankfurt,Hütter traut Iličević bereits einen Star­telfein­satz zu,https://www.ligainsider.de/niko-ilicevic_38531/huetter-traut-ili-evi-bereits-einen-startelfeinsatz-zu-421650/,0,0,0
 31572,Götze,Eintracht Frankfurt,,,0,0,0
 31743,Chandler,Eintracht Frankfurt,Chandler zurück im Trai­ningsbet­rieb,https://www.ligainsider.de/timothy-chandler_643/chandler-zurueck-im-trainingsbetrieb-416854/,0,0,0
 34493,Onyedika,Eintracht Frankfurt,Onyedika: Konstante auf der Sechs mit Luft nach oben,https://www.ligainsider.de/raphael-onyedika_26786/onyedika-konstante-auf-der-sechs-mit-luft-nach-oben-420884/,0,0,0
-34008,Uzun,Eintracht Frankfurt,Uzun mit Rückenwind Richtung Bremen,https://www.ligainsider.de/can-uzun_35949/uzun-mit-rueckenwind-richtung-bremen-421647/,0,0,0
+34008,Uzun,Eintracht Frankfurt,Uzun gilt als heißer Wechsel­kan­di­dat für den Sommer,https://www.ligainsider.de/can-uzun_35949/uzun-gilt-als-heisser-wechselkandidat-fuer-den-sommer-422201/,1,1,0
 34314,Arrhov,Eintracht Frankfurt,Arrhov außen vor: Winter-Leihe wird zum Thema,https://www.ligainsider.de/love-arrhov_38440/arrhov-aussen-vor-winter-leihe-wird-zum-thema-418380/,0,0,0
 33335,Doan,Eintracht Frankfurt,Doan kehrt gegen Gladbach in den Kader zurück,https://www.ligainsider.de/ritsu-doan_22974/doan-kehrt-gegen-gladbach-in-den-kader-zurueck-421962/,1,0,0
 34019,O. Højlund,Eintracht Frankfurt,,,0,0,0
@@ -247,7 +247,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34438,Brackelmann,FC Augsburg,Brackelmann gegen Dortmund weiterhin fraglich,https://www.ligainsider.de/calvin-brackelmann_12771/brackelmann-gegen-dortmund-weiterhin-fraglich-421954/,2,0,0
 34510,Seol,FC Augsburg,Seol muss krankheits­be­dingt pausieren,https://www.ligainsider.de/youngwoo-seol_37667/seol-muss-krankheitsbedingt-pausieren-422195/,1,0,0
 34522,Bah,FC Augsburg,Baum lobt Bah und Augsburgs „Kin­der­rie­gel“,https://www.ligainsider.de/juma-bah_39047/baum-lobt-bah-und-augsburgs-bdquo-kinderriegel-ldquo-421052/,0,0,0
-32549,Gouweleeuw,FC Augsburg,Zweimal Tribüne: Gouweleeuw muss sich ranhalten,https://www.ligainsider.de/jeffrey-gouweleeuw_1851/zweimal-tribuene-gouweleeuw-muss-sich-ranhalten-422193/,2,0,0
+32549,Gouweleeuw,FC Augsburg,FCA-Rekordspie­ler Gouweleeuw hört im Winter auf,https://www.ligainsider.de/jeffrey-gouweleeuw_1851/fca-rekordspieler-gouweleeuw-hoert-im-winter-auf-422220/,3,0,0
 32546,Wolf,FC Augsburg,Baum vor Frei­burg-Spiel mit mehreren Optionen,https://www.ligainsider.de/robin-fellhauer_24864/baum-vor-freiburg-spiel-mit-mehreren-optionen-419986/,0,0,0
 34236,Massengo,FC Augsburg,Massengo wieder bereit für die FCA-Startelf,https://www.ligainsider.de/han-noah-massengo_35978/massengo-wieder-bereit-fuer-die-fca-startelf-421957/,1,0,1
 34171,Fellhauer,FC Augsburg,Fellhauer trainiert mit reduziertem Pensum,https://www.ligainsider.de/robin-fellhauer_24864/fellhauer-trainiert-mit-reduziertem-pensum-422197/,1,0,0
@@ -297,13 +297,13 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 32921,Rönnow,1. FC Union Berlin,,,0,0,0
 33995,Querfeld,1. FC Union Berlin,Querfeld betreibt Eigenwerbung für weitere Einsätze,https://www.ligainsider.de/leopold-querfeld_27234/querfeld-betreibt-eigenwerbung-fuer-weitere-einsaetze-419700/,0,0,0
 33720,Juranović,1. FC Union Berlin,Weiter keine Option: Juranović weilt in der Heimat,https://www.ligainsider.de/josip-juranovic_26979/weiter-keine-option-juranovi-weilt-in-der-heimat-421972/,2,0,0
-33669,Nsoki,1. FC Union Berlin,Hoffnung auf Nsoki-Come­back im neuen Jahr,https://www.ligainsider.de/stanley-nsoki_18802/hoffnung-auf-nsoki-comeback-im-neuen-jahr-421872/,1,0,0
+33669,Nsoki,1. FC Union Berlin,Nsoki nimmt Teamtraining wieder auf,https://www.ligainsider.de/stanley-nsoki_18802/nsoki-nimmt-teamtraining-wieder-auf-422222/,2,0,0
 34214,Markgraf,1. FC Union Berlin,Union bestätigt schwere Markgraf-Ver­let­zung,https://www.ligainsider.de/andrik-markgraf_38588/union-bestaetigt-schwere-markgraf-verletzung-415094/,0,0,0
 33567,Rothe,1. FC Union Berlin,Thorup sieht Rothe auch in der In­nenver­teidi­gung,https://www.ligainsider.de/tom-rothe_26243/thorup-sieht-rothe-auch-in-der-innenverteidigung-421979/,1,0,0
 34061,Köhn,1. FC Union Berlin,,,0,0,0
 34455,Van Den Bosch,1. FC Union Berlin,Van Den Bosch fehlt gegen Mainz gesperrt,https://www.ligainsider.de/zeno-van-den-bosch_25990/van-den-bosch-fehlt-gegen-mainz-gesperrt-421001/,0,0,0
 33096,Trimmel,1. FC Union Berlin,Trimmel eine Option für die Startelf – rückt Haberer vor?,https://www.ligainsider.de/janik-haberer_3616/trimmel-eine-option-fuer-die-startelf-ndash-rueckt-haberer-vor-421213/,0,0,0
-32801,Uduokhai,1. FC Union Berlin,Uduokhai arbeitet wieder mit dem Ball,https://www.ligainsider.de/felix-uduokhai_7041/uduokhai-arbeitet-wieder-mit-dem-ball-421873/,1,0,0
+32801,Uduokhai,1. FC Union Berlin,Uduokhai stößt wieder zum Team,https://www.ligainsider.de/felix-uduokhai_7041/uduokhai-stoesst-wieder-zum-team-422226/,2,0,0
 32311,M. Friedrich,1. FC Union Berlin,,,0,0,0
 34506,Aebischer,1. FC Union Berlin,„Spielin­telli­gen­ter“ Aebischer für Lustrinelli un­ver­zichtbar,https://www.ligainsider.de/michel-aebischer_12508/bdquo-spielintelligenter-ldquo-aebischer-fuer-lustrinelli-unverzichtbar-419184/,0,0,0
 34191,Burcu,1. FC Union Berlin,Thorup erklärt seine System- und Personalwahl,https://www.ligainsider.de/tom-rothe_26243/thorup-erklaert-seine-system-und-personalwahl-421726/,0,0,0
@@ -343,11 +343,11 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34459,Uno,Borussia M'gladbach,Blessin lobt Neuhaus für neue Zwei­kampfstärke,https://www.ligainsider.de/florian-neuhaus_10416/blessin-lobt-neuhaus-fuer-neue-zweikampfstaerke-422109/,1,0,0
 32771,Kühn,Borussia M'gladbach,,,0,0,0
 34435,Leopold,Borussia M'gladbach,Gladbach bestätigt Kreuz­bandriss bei Leopold,https://www.ligainsider.de/enzo-leopold_20348/gladbach-bestaetigt-kreuzbandriss-bei-leopold-417526/,0,0,0
-33978,Sander,Borussia M'gladbach,Sander setzt mit dem Training aus,https://www.ligainsider.de/philipp-sander_18612/sander-setzt-mit-dem-training-aus-422187/,1,0,0
+33978,Sander,Borussia M'gladbach,Schonung für Castrop – Sander fehlt weiterhin,https://www.ligainsider.de/jens-castrop_24405/schonung-fuer-castrop-ndash-sander-fehlt-weiterhin-422224/,2,0,0
 34342,Bolin,Borussia M'gladbach,Bolin feiert Comeback bei Gladbach,https://www.ligainsider.de/hugo-bolin_37888/bolin-feiert-comeback-bei-gladbach-421521/,0,0,0
 34270,Mohya,Borussia M'gladbach,Leverkusen macht bei Mohya Ernst,https://www.ligainsider.de/wael-mohya_38636/leverkusen-macht-bei-mohya-ernst-421817/,0,0,0
 32931,Neuhaus,Borussia M'gladbach,Neuhaus: Verlänge­rung wieder ein Thema,https://www.ligainsider.de/florian-neuhaus_10416/neuhaus-verlaengerung-wieder-ein-thema-422143/,2,0,0
-34186,Castrop,Borussia M'gladbach,Blessin umreißt Posi­tionsprofil für Castrop,https://www.ligainsider.de/jens-castrop_24405/blessin-umreisst-positionsprofil-fuer-castrop-421227/,0,0,0
+34186,Castrop,Borussia M'gladbach,Schonung für Castrop – Sander fehlt weiterhin,https://www.ligainsider.de/jens-castrop_24405/schonung-fuer-castrop-ndash-sander-fehlt-weiterhin-422224/,1,0,0
 33817,Honorat,Borussia M'gladbach,Honorat meldet sich für Frankfurt-Spiel fit,https://www.ligainsider.de/franck-honorat_23248/honorat-meldet-sich-fuer-frankfurt-spiel-fit-421960/,1,0,0
 33938,Machino,Borussia M'gladbach,Blessin erwägt Star­telf-Come­back von Kleindienst,https://www.ligainsider.de/tim-kleindienst_6321/blessin-erwaegt-startelf-comeback-von-kleindienst-422118/,1,0,0
 34499,Danfa,Borussia M'gladbach,Blessin plant mit Danfa weiter von der Bank,https://www.ligainsider.de/iaia-manco-danfa_38732/blessin-plant-mit-danfa-weiter-von-der-bank-419547/,0,0,0
@@ -376,7 +376,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 33254,Pherai,Hamburger SV,Pherai kehrt auf den Platz zurück,https://www.ligainsider.de/immanuel-pherai_14097/pherai-kehrt-auf-den-platz-zurueck-422156/,2,0,0
 33877,Amoako,Hamburger SV,Winterleihe? Mehrere Klubs an Amoako dran,https://www.ligainsider.de/kofi-amoako_27549/winterleihe-mehrere-klubs-an-amoako-dran-421823/,0,0,0
 34290,Sambi Lokonga,Hamburger SV,Sambi Lokonga meldet sich nach Verletzung zurück,https://www.ligainsider.de/albert-sambi-lokonga_18447/sambi-lokonga-meldet-sich-nach-verletzung-zurueck-422052/,2,0,0
-33935,Remberg,Hamburger SV,Remberg macht Fortschritte in der Reha,https://www.ligainsider.de/nicolai-remberg_26449/remberg-macht-fortschritte-in-der-reha-420748/,0,0,0
+33935,Remberg,Hamburger SV,HSV arbeitet an Verlänge­rung mit Remberg,https://www.ligainsider.de/nicolai-remberg_26449/hsv-arbeitet-an-verlaengerung-mit-remberg-422199/,1,0,0
 34296,Fábio Vieira,Hamburger SV,Nur in der B-Elf: Vieira droht ein Bankplatz,https://www.ligainsider.de/fabio-vieira_24438/nur-in-der-b-elf-vieira-droht-ein-bankplatz-422191/,1,0,0
 34508,Moffi,Hamburger SV,"HSV-Sturmfra­ge: Moffi, Daka oder Stange?",https://www.ligainsider.de/terem-moffi_39019/hsv-sturmfrage-moffi-daka-oder-stange-421901/,1,0,0
 34483,Daka,Hamburger SV,"HSV-Sturmfra­ge: Moffi, Daka oder Stange?",https://www.ligainsider.de/terem-moffi_39019/hsv-sturmfrage-moffi-daka-oder-stange-421901/,1,0,0
@@ -395,7 +395,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34241,Sebulonsen,1. FC Köln,Sebulonsen beim FC gefragt: Mit Vollgas in die Startelf,https://www.ligainsider.de/sebastian-sebulonsen_38632/sebulonsen-beim-fc-gefragt-mit-vollgas-in-die-startelf-418438/,0,0,0
 34475,G. Mensah,1. FC Köln,,,0,0,0
 34135,Schmied,1. FC Köln,Schmied kehrt auf den Trai­ningsplatz zurück,https://www.ligainsider.de/joel-schmied_38328/schmied-kehrt-auf-den-trainingsplatz-zurueck-422092/,1,0,0
-34469,Lochoshvili,1. FC Köln,Lochoshvili trainiert zum Wochenstart individuell,https://www.ligainsider.de/luka-lochoshvili_23949/lochoshvili-trainiert-zum-wochenstart-individuell-422185/,2,0,0
+34469,Lochoshvili,1. FC Köln,Lochoshvili steigt wieder ins Teamtraining ein,https://www.ligainsider.de/luka-lochoshvili_23949/lochoshvili-steigt-wieder-ins-teamtraining-ein-422205/,3,0,0
 32919,Sosa,1. FC Köln,Sosa gibt Entwarnung nach Auswechslung,https://www.ligainsider.de/borna-sosa_12284/sosa-gibt-entwarnung-nach-auswechslung-422097/,1,0,0
 32881,Maina,1. FC Köln,Maina steht gegen Leipzig zur Verfügung,https://www.ligainsider.de/linton-maina_18217/maina-steht-gegen-leipzig-zur-verfuegung-422030/,2,0,0
 33130,Krauß,1. FC Köln,,,0,0,0
@@ -403,7 +403,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 33157,Skhiri,1. FC Köln,Skhiri setzt Come­back-Ar­beit auf dem Platz fort,https://www.ligainsider.de/ellyes-skhiri_20776/skhiri-setzt-comeback-arbeit-auf-dem-platz-fort-421978/,1,0,0
 34484,Okon-Engstler,1. FC Köln,,,0,0,0
 34497,Neves,1. FC Köln,Offiziell: Köln holt Benfica-Ta­lent Neves,https://www.ligainsider.de/gil-neves_39018/offiziell-koeln-holt-benfica-talent-neves-415925/,0,0,0
-34512,Moore,1. FC Köln,Moore bricht Training angeschlagen ab,https://www.ligainsider.de/mikey-moore_38448/moore-bricht-training-angeschlagen-ab-422186/,2,0,0
+34512,Moore,1. FC Köln,Entwarnung bei Moore nach Trai­ningsabbruch,https://www.ligainsider.de/mikey-moore_38448/entwarnung-bei-moore-nach-trainingsabbruch-422206/,3,0,0
 34504,Dallinga,1. FC Köln,Köln erwartet Dallinga diese Saison nicht zurück,https://www.ligainsider.de/thijs-dallinga_36506/koeln-erwartet-dallinga-diese-saison-nicht-zurueck-418725/,0,0,0
 34480,Heskey,1. FC Köln,Wagner sieht Heskey auf dem richtigen Weg,https://www.ligainsider.de/reigan-heskey_38945/wagner-sieht-heskey-auf-dem-richtigen-weg-419515/,0,0,0
 34141,M. El Mala,1. FC Köln,,,0,0,0
@@ -437,7 +437,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34513,Regeer,SV Werder Bremen,Regeer verpasst Jah­re­sabschluss,https://www.ligainsider.de/youri-regeer_25841/regeer-verpasst-jahresabschluss-422148/,2,0,0
 34442,Chuki,SV Werder Bremen,Steuerung: Chuki legt Trainingspau­se ein,https://www.ligainsider.de/chuki_38831/steuerung-chuki-legt-trainingspause-ein-421478/,0,0,0
 34471,Erevbenagie,SV Werder Bremen,Rückkehrer erschweren Lage für Erevbenagie,https://www.ligainsider.de/paul-erevbenagie_38929/rueckkehrer-erschweren-lage-fuer-erevbenagie-421605/,0,0,0
-34430,Quetant,SV Werder Bremen,Länderspiel­debüt für Haiti: Quetant im Reifeprozess,https://www.ligainsider.de/kenny-quetant_38826/laenderspieldebuet-fuer-haiti-quetant-im-reifeprozess-418519/,0,0,0
+34430,Quetant,SV Werder Bremen,Werder strebt Winterleihe von Quetant an,https://www.ligainsider.de/kenny-quetant_38826/werder-strebt-winterleihe-von-quetant-an-422214/,1,1,0
 34244,Musah,SV Werder Bremen,Musah muss operiert werden,https://www.ligainsider.de/salim-musah_37144/musah-muss-operiert-werden-418602/,0,0,0
 33923,Grüll,SV Werder Bremen,,,0,0,0
 33741,Topp,SV Werder Bremen,Topp peilt Kader­come­back im Januar an,https://www.ligainsider.de/keke-topp_35787/topp-peilt-kadercomeback-im-januar-an-421919/,1,0,0
@@ -507,17 +507,17 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 34443,Awortwie-Grant,SC Paderborn,,,0,0,0
 34403,Hoffmeier,SC Paderborn,Hoffmeier schöpft Zuversicht nach langer Leidenszeit,https://www.ligainsider.de/marcel-hoffmeier_26447/hoffmeier-schoepft-zuversicht-nach-langer-leidenszeit-422190/,1,0,0
 34402,T. Scheller,SC Paderborn,,,0,0,0
-34401,Hansen,SC Paderborn,Ver­teidi­ger-Duo muss gegen den VfB entkräftet raus,https://www.ligainsider.de/mattes-hansen_35894/verteidiger-duo-muss-gegen-den-vfb-entkraeftet-raus-418994/,0,0,0
+34401,Hansen,SC Paderborn,Paderborn bangt um Han­sen-Ein­satz,https://www.ligainsider.de/mattes-hansen_35894/paderborn-bangt-um-hansen-einsatz-422217/,1,0,0
 31586,F. Götze,SC Paderborn,,,0,0,0
 34460,ter Horst,SC Paderborn,Ter Horst vor Rückkehr in die Pa­der­born-Star­telf,https://www.ligainsider.de/jano-ter-horst_36702/ter-horst-vor-rueckkehr-in-die-paderborn-startelf-421975/,2,0,0
-34456,Obermair,SC Paderborn,Obermair meldet sich für El­versberg-Spiel fit,https://www.ligainsider.de/raphael-obermair_12780/obermair-meldet-sich-fuer-elversberg-spiel-fit-421976/,2,0,0
+34456,Obermair,SC Paderborn,Obermair vor Rückkehr in die SCP-Startelf,https://www.ligainsider.de/raphael-obermair_12780/obermair-vor-rueckkehr-in-die-scp-startelf-422219/,3,0,1
 34436,Baack,SC Paderborn,Baack tritt erkältet kürzer – Einsatz nicht gefährdet,https://www.ligainsider.de/tom-baack_7463/baack-tritt-erkaeltet-kuerzer-ndash-einsatz-nicht-gefaehrdet-421154/,0,0,0
-34414,Mohr,SC Paderborn,Mohr vor Verlänge­rung in Paderborn,https://www.ligainsider.de/niklas-mohr_38856/mohr-vor-verlaengerung-in-paderborn-418627/,0,0,0
+34414,Mohr,SC Paderborn,Klaas steht vor Abschied aus Paderborn,https://www.ligainsider.de/sebastian-klaas_15795/klaas-steht-vor-abschied-aus-paderborn-422225/,1,1,0
 34412,R. Müller,SC Paderborn,,,0,0,0
 34411,Sticker,SC Paderborn,Paderborn dreht Testspiel gegen Southampton,https://www.ligainsider.de/laurin-curda_36261/paderborn-dreht-testspiel-gegen-southampton-415590/,0,0,0
 34410,Curda,SC Paderborn,Paderborn muss rund vier Monate auf Curda verzichten,https://www.ligainsider.de/laurin-curda_36261/paderborn-muss-rund-vier-monate-auf-curda-verzichten-421755/,0,0,0
-34409,Gayret,SC Paderborn,Gayret absolviert erste Zweikampf-Ele­men­te,https://www.ligainsider.de/timur-gayret_26215/gayret-absolviert-erste-zweikampf-elemente-419432/,0,0,0
-34408,Klaas,SC Paderborn,Klaas ist nach Verletzung wieder fit,https://www.ligainsider.de/sebastian-klaas_15795/klaas-ist-nach-verletzung-wieder-fit-421543/,0,0,0
+34409,Gayret,SC Paderborn,Gayret absolviert Teile des Teamtrai­nings,https://www.ligainsider.de/timur-gayret_26215/gayret-absolviert-teile-des-teamtrainings-422218/,1,0,0
+34408,Klaas,SC Paderborn,Klaas steht vor Abschied aus Paderborn,https://www.ligainsider.de/sebastian-klaas_15795/klaas-steht-vor-abschied-aus-paderborn-422225/,1,1,0
 34406,Castañeda,SC Paderborn,Castañeda entwickelt sich zum Anker,https://www.ligainsider.de/santiago-castaneda_37450/castaneda-entwickelt-sich-zum-anker-418372/,0,0,0
 33666,Ulrich,SC Paderborn,Nach Patzern: Kettemann lobt Ulrichs Reaktion,https://www.ligainsider.de/laurin-ulrich_27568/nach-patzern-kettemann-lobt-ulrichs-reaktion-422104/,1,0,0
 34107,Đurić,SC Paderborn,,,0,0,0
@@ -525,7 +525,7 @@ spieler_id,name,verein,news_headline,news_link,news_count_7d,transfer_news_flag,
 32087,Michel,SC Paderborn,Kettemann lobt: „Besserer Michel als letztes Jahr“,https://www.ligainsider.de/sven-michel_2391/kettemann-lobt-bdquo-besserer-michel-als-letztes-jahr-ldquo-421345/,0,0,0
 33219,Batista Meier,SC Paderborn,Paderborn muss auf Batista Meier verzichten,https://www.ligainsider.de/oliver-batista-meier_19164/paderborn-muss-auf-batista-meier-verzichten-419460/,0,0,0
 34419,Marino,SC Paderborn,Dreierpack: Marino begeistert Kettemann,https://www.ligainsider.de/stefano-marino_27339/dreierpack-marino-begeistert-kettemann-421344/,0,0,0
-34418,Millgramm,SC Paderborn,Millgramm nach Testspiel angeschlagen,https://www.ligainsider.de/albert-millgramm_38879/millgramm-nach-testspiel-angeschlagen-416395/,0,0,0
+34418,Millgramm,SC Paderborn,Klaas steht vor Abschied aus Paderborn,https://www.ligainsider.de/sebastian-klaas_15795/klaas-steht-vor-abschied-aus-paderborn-422225/,1,1,0
 34416,Eickel,SC Paderborn,In der Regional­li­ga: Eickel gibt sein Comeback,https://www.ligainsider.de/lasse-eickel_38880/in-der-regionalliga-eickel-gibt-sein-comeback-419003/,0,0,0
 33600,Pieringer,SC Paderborn,Kettemann lobt Pieringer: „Sehr erfahren“,https://www.ligainsider.de/marvin-pieringer_20424/kettemann-lobt-pieringer-bdquo-sehr-erfahren-ldquo-420515/,0,0,0
 33570,Vidović,SC Paderborn,Vidović steht wieder zur Verfügung,https://www.ligainsider.de/gabriel-vidovic_26231/vidovi-steht-wieder-zur-verfuegung-421977/,2,0,0
